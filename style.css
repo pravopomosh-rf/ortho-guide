@@ -209,6 +209,8 @@ a.warnbar .wi{flex:none;width:46px;height:46px;border-radius:14px;display:grid;p
 a.warnbar .wi svg{width:26px;height:26px}
 a.warnbar b{display:block;font-size:19px;color:var(--red)}
 a.warnbar small{display:block;font-size:15px;color:var(--ink2);margin-top:2px}
+.warnbar.urgtop{margin:4px 0 14px}
+.urgact{display:grid;gap:10px;margin:6px 0 16px}.urgact a{display:block;padding:12px 14px;border-radius:16px;text-decoration:none;color:inherit;border:1px solid #e5ddd0;background:#fff;box-shadow:var(--shadow)}.urgact a b{display:block;font-size:18px;margin-bottom:3px}.urgact a span{font-size:15px;line-height:1.35;color:var(--ink2)}.urgact .u1{background:var(--red-l);border-color:#f1c4bf}.urgact .u1 b{color:var(--red)}.urgact .u2{background:#FFF7ED;border-color:#f6d3a8}.urgact .u2 b{color:#B45309}.urgact .u3 b{color:#1f4e79}.urgact p{margin:2px 4px;font-weight:700;font-size:15px}
 .reg{margin-top:30px;scroll-margin-top:12px}
 .regh{display:flex;align-items:center;gap:12px;font-size:22px;margin:0 0 12px;color:var(--ink)}
 .regh img{flex:none;width:52px;height:52px;border-radius:16px;object-fit:cover;box-shadow:var(--shadow)}
