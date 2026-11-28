@@ -34,7 +34,7 @@
 | osteosynthesis | ×4 видео 5 | ✓ |
 | oxygen-sleep | ×4 видео 1 | ✓ |
 | pain | ×4 видео 1 | ✓ |
-| postop | ×4 видео 1 | ✓ |
+| postop | ×4 видео 1 (28.11: P05 тромб→приёмное) | ✓ |
 | preop | ×4 видео 2 | ✓ |
 | pressure-sores | ×4 видео 2 | ✓ |
 | purulent-infection | ×4 видео 1 | ✓ |
@@ -68,6 +68,9 @@
 - thr-home.webp перерисовать; stairs — метки; o2 «синие губы»; AR мн.ч. остаток; osteo ar — Stage-ar.
 - Разделы для врачей / медсестёр / «Мемшальти» (ru+he) — нет.
 - Чек-лист «Что взять в больницу», «Вопросы врачу» — нет.
+
+- АУДИТ 28.11 (сделано 28.11 вечер): страницы ×4 опубликованы — глаза Septal Scrub/Sage (промывать ≥20 мин, срочно к врачу, лучше окулисту); тромб = «сразу в приёмное» (postop, enoxaparin, tkr, amputation, ankle-fracture, fusion-discectomy, knee-arthroscopy, osteosynthesis, thr-anterior); postop — три срочных действия над видео + NICE NG158; главная — «Тревожные признаки после операции» вверху; поиск — карточки «позвоночник»/«тромб»; enox — новая схема Крусии; ar-правки (postop, compartment, rehab). Ролики: postop ru/he/ar/en переозвучены (P05, ar P04).
+- ОСТАЛОСЬ по аудиту 28.11: ролики amp/ankle/arth(ar,en) — озвучка готова, рендер; arth ru/he, enox ×4, osteo ×4 — озвучка (manus/todo_audit2811.json, 21 часть) → рендер; preop-ролик S3 (фраза про глаза ×4, текст одобрен: gpt/audit2811_check.txt) — переозвучка+перерендер; «срочно к врачу» при боли/отёке икры ещё на swelling, thr-home, walker, achilles-repair, hip-fracture, rehab, thr (не унифицировано); comp ar CS03 озвучка «هذه الحيّز».
 
 ## 3. Задачи Георгия (по порядку)
 | # | Задача | Статус |
