@@ -1183,6 +1183,64 @@
 }
 }
 },
+"fibula-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "3:40",
+"f": "video/fib_ar.mp4",
+"s": 220
+}
+],
+"main": {
+"d": "3:40",
+"f": "video/fib_ar.mp4",
+"s": 220
+}
+},
+"en": {
+"all": [
+{
+"d": "3:19",
+"f": "video/fib_en.mp4",
+"s": 199
+}
+],
+"main": {
+"d": "3:19",
+"f": "video/fib_en.mp4",
+"s": 199
+}
+},
+"he": {
+"all": [
+{
+"d": "3:19",
+"f": "video/fib_he.mp4",
+"s": 199
+}
+],
+"main": {
+"d": "3:19",
+"f": "video/fib_he.mp4",
+"s": 199
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:17",
+"f": "video/fib_ru.mp4",
+"s": 197
+}
+],
+"main": {
+"d": "3:17",
+"f": "video/fib_ru.mp4",
+"s": 197
+}
+}
+},
 "fusion-discectomy.html": {
 "ar": {
 "all": [
