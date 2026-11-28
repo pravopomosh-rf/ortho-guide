@@ -24,6 +24,7 @@ def block_h(s, L):
     i = s.find('<header>'); j = s.find('</header>')
     return block(s[i:j], L)
 
+VM = json.load(open(R + '/media/vmeta.json', encoding='utf8')) if os.path.exists(R + '/media/vmeta.json') else {}
 D = {}
 pages = {}
 for f in sorted(glob.glob(R + '/ops/*.html')):
@@ -39,8 +40,10 @@ for L in LS:
         items = []
         pb = re.search(r'<a class="pathbar" href="([^"#]*)#lang=%s"[^>]*>.*?<b>(.*?)</b>' % L, body, re.S)
         if pb: items.append({'t': T(pb.group(2)), 'h': pb.group(1), 'p': 1})
-        for c in re.finditer(r'<a class="pc( vd)?" href="([^"#]*)#lang=%s">.*?<span class="pt">(.*?)</span>' % L, body, re.S):
-            items.append({'t': T(c.group(3)), 'h': c.group(2), 'v': 1 if c.group(1) else 0})
+        for c in re.finditer(r'<a class="pc( vd)?" href="([^"#]*)#lang=%s(?:&amp;[^"]*)?">.*?<span class="pt">(.*?)</span>' % L, body, re.S):
+            # 28.11: наличие видео — из единого источника media/vmeta.json (tools/vmeta.py)
+            hv = VM.get(c.group(2).split('/')[-1], {}).get(L)
+            items.append({'t': T(c.group(3)), 'h': c.group(2), 'v': 1 if hv else 0})
         # маршруты, которых нет на главной (например, запястье) — в свой раздел
         for pn, sk in EXTRA.items():
             if sk == key and pn in pages and not any(x['h'] == 'ops/' + pn for x in items):

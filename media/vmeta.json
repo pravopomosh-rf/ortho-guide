@@ -1,0 +1,3804 @@
+{
+"achilles-repair.html": {
+"ar": {
+"all": [
+{
+"d": "3:30",
+"f": "video/achil_ar.mp4",
+"s": 210
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "3:30",
+"f": "video/achil_ar.mp4",
+"s": 210
+}
+},
+"en": {
+"all": [
+{
+"d": "3:09",
+"f": "video/achil_en.mp4",
+"s": 189
+},
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:09",
+"f": "video/achil_en.mp4",
+"s": 189
+}
+},
+"he": {
+"all": [
+{
+"d": "3:08",
+"f": "video/achil_he.mp4",
+"s": 188
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:08",
+"f": "video/achil_he.mp4",
+"s": 188
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:00",
+"f": "video/achil_ru.mp4",
+"s": 180
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:00",
+"f": "video/achil_ru.mp4",
+"s": 180
+}
+}
+},
+"admission.html": {
+"ar": {
+"all": [
+{
+"d": "3:55",
+"f": "video/admv_ar.mp4",
+"s": 235
+}
+],
+"main": {
+"d": "3:55",
+"f": "video/admv_ar.mp4",
+"s": 235
+}
+},
+"en": {
+"all": [
+{
+"d": "3:32",
+"f": "video/admv_en.mp4",
+"s": 212
+}
+],
+"main": {
+"d": "3:32",
+"f": "video/admv_en.mp4",
+"s": 212
+}
+},
+"he": {
+"all": [
+{
+"d": "3:29",
+"f": "video/admv_he.mp4",
+"s": 209
+}
+],
+"main": {
+"d": "3:29",
+"f": "video/admv_he.mp4",
+"s": 209
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:30",
+"f": "video/admv_ru.mp4",
+"s": 210
+}
+],
+"main": {
+"d": "3:30",
+"f": "video/admv_ru.mp4",
+"s": 210
+}
+}
+},
+"after-anaesthesia.html": {
+"ar": {
+"all": [
+{
+"d": "4:15",
+"f": "video/anest_ar.mp4",
+"s": 255
+}
+],
+"main": {
+"d": "4:15",
+"f": "video/anest_ar.mp4",
+"s": 255
+}
+},
+"en": {
+"all": [
+{
+"d": "3:33",
+"f": "video/anest_en.mp4",
+"s": 213
+}
+],
+"main": {
+"d": "3:33",
+"f": "video/anest_en.mp4",
+"s": 213
+}
+},
+"he": {
+"all": [
+{
+"d": "3:45",
+"f": "video/anest_he.mp4",
+"s": 225
+}
+],
+"main": {
+"d": "3:45",
+"f": "video/anest_he.mp4",
+"s": 225
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:49",
+"f": "video/anest_ru.mp4",
+"s": 229
+}
+],
+"main": {
+"d": "3:49",
+"f": "video/anest_ru.mp4",
+"s": 229
+}
+}
+},
+"after-surgery.html": {
+"ar": {
+"all": [
+{
+"d": "4:40",
+"f": "video/ward_ar.mp4",
+"s": 280
+},
+{
+"d": "4:17",
+"f": "video/first_ar.mp4",
+"s": 257
+}
+],
+"main": {
+"d": "4:40",
+"f": "video/ward_ar.mp4",
+"s": 280
+}
+},
+"en": {
+"all": [
+{
+"d": "4:11",
+"f": "video/ward_en.mp4",
+"s": 251
+},
+{
+"d": "4:01",
+"f": "video/first_en.mp4",
+"s": 241
+}
+],
+"main": {
+"d": "4:11",
+"f": "video/ward_en.mp4",
+"s": 251
+}
+},
+"he": {
+"all": [
+{
+"d": "4:07",
+"f": "video/ward_he.mp4",
+"s": 247
+},
+{
+"d": "3:49",
+"f": "video/first_he.mp4",
+"s": 229
+}
+],
+"main": {
+"d": "4:07",
+"f": "video/ward_he.mp4",
+"s": 247
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:07",
+"f": "video/ward_ru.mp4",
+"s": 247
+},
+{
+"d": "4:02",
+"f": "video/first_ru.mp4",
+"s": 242
+}
+],
+"main": {
+"d": "4:07",
+"f": "video/ward_ru.mp4",
+"s": 247
+}
+}
+},
+"amputation.html": {
+"ar": {
+"all": [
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "4:15",
+"f": "video/amp_ar.mp4",
+"s": 255
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:15",
+"f": "video/amp_ar.mp4",
+"s": 255
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:39",
+"f": "video/amp_en.mp4",
+"s": 219
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:39",
+"f": "video/amp_en.mp4",
+"s": 219
+}
+},
+"he": {
+"all": [
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "3:33",
+"f": "video/amp_he.mp4",
+"s": 213
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:33",
+"f": "video/amp_he.mp4",
+"s": 213
+}
+},
+"ru": {
+"all": [
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "3:36",
+"f": "video/amp_ru.mp4",
+"s": 216
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:36",
+"f": "video/amp_ru.mp4",
+"s": 216
+}
+}
+},
+"ankle-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "5:18",
+"f": "video/ankle_ar.mp4",
+"s": 318
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "5:18",
+"f": "video/ankle_ar.mp4",
+"s": 318
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:55",
+"f": "video/ankle_en.mp4",
+"s": 235
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:55",
+"f": "video/ankle_en.mp4",
+"s": 235
+}
+},
+"he": {
+"all": [
+{
+"d": "4:02",
+"f": "video/ankle_he.mp4",
+"s": 242
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "4:02",
+"f": "video/ankle_he.mp4",
+"s": 242
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:04",
+"f": "video/ankle_ru.mp4",
+"s": 244
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "4:04",
+"f": "video/ankle_ru.mp4",
+"s": 244
+}
+}
+},
+"ankle-path.html": {
+"ar": {
+"all": [
+{
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+],
+"main": {
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+},
+"en": {
+"all": [
+{
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+],
+"main": {
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+},
+"he": {
+"all": [
+{
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+],
+"main": {
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+},
+"ru": {
+"all": [
+{
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+],
+"main": {
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+}
+},
+"breathing.html": {
+"ar": {
+"all": [
+{
+"d": "2:50",
+"f": "video/breath_ar.mp4",
+"s": 170
+}
+],
+"main": {
+"d": "2:50",
+"f": "video/breath_ar.mp4",
+"s": 170
+}
+},
+"en": {
+"all": [
+{
+"d": "2:21",
+"f": "video/breath_en.mp4",
+"s": 141
+}
+],
+"main": {
+"d": "2:21",
+"f": "video/breath_en.mp4",
+"s": 141
+}
+},
+"he": {
+"all": [
+{
+"d": "2:26",
+"f": "video/breath_he.mp4",
+"s": 146
+}
+],
+"main": {
+"d": "2:26",
+"f": "video/breath_he.mp4",
+"s": 146
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:38",
+"f": "video/breath_ru.mp4",
+"s": 158
+}
+],
+"main": {
+"d": "2:38",
+"f": "video/breath_ru.mp4",
+"s": 158
+}
+}
+},
+"cellulitis.html": {
+"ar": {
+"all": [
+{
+"d": "4:37",
+"f": "video/cellv_ar.mp4",
+"s": 277
+}
+],
+"main": {
+"d": "4:37",
+"f": "video/cellv_ar.mp4",
+"s": 277
+}
+},
+"en": {
+"all": [
+{
+"d": "3:40",
+"f": "video/cellv_en.mp4",
+"s": 220
+}
+],
+"main": {
+"d": "3:40",
+"f": "video/cellv_en.mp4",
+"s": 220
+}
+},
+"he": {
+"all": [
+{
+"d": "4:10",
+"f": "video/cellv_he.mp4",
+"s": 250
+}
+],
+"main": {
+"d": "4:10",
+"f": "video/cellv_he.mp4",
+"s": 250
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:02",
+"f": "video/cellv_ru.mp4",
+"s": 242
+}
+],
+"main": {
+"d": "4:02",
+"f": "video/cellv_ru.mp4",
+"s": 242
+}
+}
+},
+"compartment.html": {
+"ar": {
+"all": [
+{
+"d": "3:44",
+"f": "video/comp_ar.mp4",
+"s": 224
+}
+],
+"main": {
+"d": "3:44",
+"f": "video/comp_ar.mp4",
+"s": 224
+}
+},
+"en": {
+"all": [
+{
+"d": "3:30",
+"f": "video/comp_en.mp4",
+"s": 210
+}
+],
+"main": {
+"d": "3:30",
+"f": "video/comp_en.mp4",
+"s": 210
+}
+},
+"he": {
+"all": [
+{
+"d": "3:25",
+"f": "video/comp_he.mp4",
+"s": 205
+}
+],
+"main": {
+"d": "3:25",
+"f": "video/comp_he.mp4",
+"s": 205
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:18",
+"f": "video/comp_ru.mp4",
+"s": 198
+}
+],
+"main": {
+"d": "3:18",
+"f": "video/comp_ru.mp4",
+"s": 198
+}
+}
+},
+"cpe-vre.html": {
+"ar": {
+"all": [
+{
+"d": "3:17",
+"f": "video/cpe_ar.mp4",
+"s": 197
+}
+],
+"main": {
+"d": "3:17",
+"f": "video/cpe_ar.mp4",
+"s": 197
+}
+},
+"en": {
+"all": [
+{
+"d": "2:58",
+"f": "video/cpe_en.mp4",
+"s": 178
+}
+],
+"main": {
+"d": "2:58",
+"f": "video/cpe_en.mp4",
+"s": 178
+}
+},
+"he": {
+"all": [
+{
+"d": "2:13",
+"f": "video/cpe_he.mp4",
+"s": 133
+}
+],
+"main": {
+"d": "2:13",
+"f": "video/cpe_he.mp4",
+"s": 133
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:20",
+"f": "video/cpe_ru.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "2:20",
+"f": "video/cpe_ru.mp4",
+"s": 140
+}
+}
+},
+"delirium.html": {
+"ar": {
+"all": [
+{
+"d": "3:18",
+"f": "video/delir_ar.mp4",
+"s": 198
+}
+],
+"main": {
+"d": "3:18",
+"f": "video/delir_ar.mp4",
+"s": 198
+}
+},
+"en": {
+"all": [
+{
+"d": "2:59",
+"f": "video/delir_en.mp4",
+"s": 179
+}
+],
+"main": {
+"d": "2:59",
+"f": "video/delir_en.mp4",
+"s": 179
+}
+},
+"he": {
+"all": [
+{
+"d": "3:00",
+"f": "video/delir_he.mp4",
+"s": 180
+}
+],
+"main": {
+"d": "3:00",
+"f": "video/delir_he.mp4",
+"s": 180
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:19",
+"f": "video/delir_ru.mp4",
+"s": 199
+}
+],
+"main": {
+"d": "3:19",
+"f": "video/delir_ru.mp4",
+"s": 199
+}
+}
+},
+"diabetic-foot.html": {
+"ar": {
+"all": [
+{
+"d": "6:37",
+"f": "video/dfv_ar.mp4",
+"s": 397
+}
+],
+"main": {
+"d": "6:37",
+"f": "video/dfv_ar.mp4",
+"s": 397
+}
+},
+"en": {
+"all": [
+{
+"d": "5:34",
+"f": "video/dfv_en.mp4",
+"s": 334
+}
+],
+"main": {
+"d": "5:34",
+"f": "video/dfv_en.mp4",
+"s": 334
+}
+},
+"he": {
+"all": [
+{
+"d": "5:51",
+"f": "video/dfv_he.mp4",
+"s": 351
+}
+],
+"main": {
+"d": "5:51",
+"f": "video/dfv_he.mp4",
+"s": 351
+}
+},
+"ru": {
+"all": [
+{
+"d": "5:41",
+"f": "video/dfv_ru.mp4",
+"s": 341
+}
+],
+"main": {
+"d": "5:41",
+"f": "video/dfv_ru.mp4",
+"s": 341
+}
+}
+},
+"drain.html": {
+"ar": {
+"all": [
+{
+"d": "4:01",
+"f": "video/drain_ar.mp4",
+"s": 241
+}
+],
+"main": {
+"d": "4:01",
+"f": "video/drain_ar.mp4",
+"s": 241
+}
+},
+"en": {
+"all": [
+{
+"d": "3:35",
+"f": "video/drain_en.mp4",
+"s": 215
+}
+],
+"main": {
+"d": "3:35",
+"f": "video/drain_en.mp4",
+"s": 215
+}
+},
+"he": {
+"all": [
+{
+"d": "3:33",
+"f": "video/drain_he.mp4",
+"s": 213
+}
+],
+"main": {
+"d": "3:33",
+"f": "video/drain_he.mp4",
+"s": 213
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:45",
+"f": "video/drain_ru.mp4",
+"s": 225
+}
+],
+"main": {
+"d": "3:45",
+"f": "video/drain_ru.mp4",
+"s": 225
+}
+}
+},
+"dressings.html": {
+"ar": {
+"all": [
+{
+"d": "3:46",
+"f": "video/dress_ar.mp4",
+"s": 226
+}
+],
+"main": {
+"d": "3:46",
+"f": "video/dress_ar.mp4",
+"s": 226
+}
+},
+"en": {
+"all": [
+{
+"d": "3:21",
+"f": "video/dress_en.mp4",
+"s": 201
+}
+],
+"main": {
+"d": "3:21",
+"f": "video/dress_en.mp4",
+"s": 201
+}
+},
+"he": {
+"all": [
+{
+"d": "3:28",
+"f": "video/dress_he.mp4",
+"s": 208
+}
+],
+"main": {
+"d": "3:28",
+"f": "video/dress_he.mp4",
+"s": 208
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:14",
+"f": "video/dress_ru.mp4",
+"s": 194
+}
+],
+"main": {
+"d": "3:14",
+"f": "video/dress_ru.mp4",
+"s": 194
+}
+}
+},
+"durotomy.html": {
+"ar": {
+"all": [
+{
+"d": "3:35",
+"f": "video/dura_ar.mp4",
+"s": 215
+}
+],
+"main": {
+"d": "3:35",
+"f": "video/dura_ar.mp4",
+"s": 215
+}
+},
+"en": {
+"all": [
+{
+"d": "3:11",
+"f": "video/dura_en.mp4",
+"s": 191
+}
+],
+"main": {
+"d": "3:11",
+"f": "video/dura_en.mp4",
+"s": 191
+}
+},
+"he": {
+"all": [
+{
+"d": "3:14",
+"f": "video/dura_he.mp4",
+"s": 194
+}
+],
+"main": {
+"d": "3:14",
+"f": "video/dura_he.mp4",
+"s": 194
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:23",
+"f": "video/dura_ru.mp4",
+"s": 203
+}
+],
+"main": {
+"d": "3:23",
+"f": "video/dura_ru.mp4",
+"s": 203
+}
+}
+},
+"enoxaparin-injections.html": {
+"ar": {
+"all": [
+{
+"d": "4:19",
+"f": "video/enox_ar.mp4",
+"s": 259
+}
+],
+"main": {
+"d": "4:19",
+"f": "video/enox_ar.mp4",
+"s": 259
+}
+},
+"en": {
+"all": [
+{
+"d": "3:39",
+"f": "video/enox_en.mp4",
+"s": 219
+}
+],
+"main": {
+"d": "3:39",
+"f": "video/enox_en.mp4",
+"s": 219
+}
+},
+"he": {
+"all": [
+{
+"d": "3:42",
+"f": "video/enox_he.mp4",
+"s": 222
+}
+],
+"main": {
+"d": "3:42",
+"f": "video/enox_he.mp4",
+"s": 222
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:44",
+"f": "video/enox_ru.mp4",
+"s": 224
+}
+],
+"main": {
+"d": "3:44",
+"f": "video/enox_ru.mp4",
+"s": 224
+}
+}
+},
+"falls.html": {
+"ar": {
+"all": [
+{
+"d": "3:02",
+"f": "video/falls_ar.mp4",
+"s": 182
+}
+],
+"main": {
+"d": "3:02",
+"f": "video/falls_ar.mp4",
+"s": 182
+}
+},
+"en": {
+"all": [
+{
+"d": "2:40",
+"f": "video/falls_en.mp4",
+"s": 160
+}
+],
+"main": {
+"d": "2:40",
+"f": "video/falls_en.mp4",
+"s": 160
+}
+},
+"he": {
+"all": [
+{
+"d": "2:44",
+"f": "video/falls_he.mp4",
+"s": 164
+}
+],
+"main": {
+"d": "2:44",
+"f": "video/falls_he.mp4",
+"s": 164
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:49",
+"f": "video/falls_ru.mp4",
+"s": 169
+}
+],
+"main": {
+"d": "2:49",
+"f": "video/falls_ru.mp4",
+"s": 169
+}
+}
+},
+"fusion-discectomy.html": {
+"ar": {
+"all": [
+{
+"d": "3:54",
+"f": "video/fusion_ar.mp4",
+"s": 234
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "5:39",
+"f": "video/spinelong_ar.mp4",
+"s": 339
+},
+{
+"d": "3:19",
+"f": "video/spinimp_ar.mp4",
+"s": 199
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "3:54",
+"f": "video/fusion_ar.mp4",
+"s": 234
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:04",
+"f": "video/fusion_en.mp4",
+"s": 184
+},
+{
+"d": "4:44",
+"f": "video/spinelong_en.mp4",
+"s": 284
+},
+{
+"d": "3:02",
+"f": "video/spinimp_en.mp4",
+"s": 182
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:04",
+"f": "video/fusion_en.mp4",
+"s": 184
+}
+},
+"he": {
+"all": [
+{
+"d": "3:02",
+"f": "video/fusion_he.mp4",
+"s": 182
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "5:06",
+"f": "video/spinelong_he.mp4",
+"s": 306
+},
+{
+"d": "3:08",
+"f": "video/spinimp_he.mp4",
+"s": 188
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:02",
+"f": "video/fusion_he.mp4",
+"s": 182
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:16",
+"f": "video/fusion_ru.mp4",
+"s": 196
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "5:03",
+"f": "video/spinelong_ru.mp4",
+"s": 303
+},
+{
+"d": "3:14",
+"f": "video/spinimp_ru.mp4",
+"s": 194
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:16",
+"f": "video/fusion_ru.mp4",
+"s": 196
+}
+}
+},
+"hip-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "5:23",
+"f": "video/hipfxv_ar.mp4",
+"s": 323
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "5:23",
+"f": "video/hipfxv_ar.mp4",
+"s": 323
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "4:33",
+"f": "video/hipfxv_en.mp4",
+"s": 273
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "4:33",
+"f": "video/hipfxv_en.mp4",
+"s": 273
+}
+},
+"he": {
+"all": [
+{
+"d": "4:49",
+"f": "video/hipfxv_he.mp4",
+"s": 289
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "4:49",
+"f": "video/hipfxv_he.mp4",
+"s": 289
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:39",
+"f": "video/hipfxv_ru.mp4",
+"s": 279
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "4:39",
+"f": "video/hipfxv_ru.mp4",
+"s": 279
+}
+}
+},
+"hip-path.html": {
+"ar": {
+"all": [
+{
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+],
+"main": {
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+},
+"en": {
+"all": [
+{
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+],
+"main": {
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+},
+"he": {
+"all": [
+{
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+],
+"main": {
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+},
+"ru": {
+"all": [
+{
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+],
+"main": {
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+}
+},
+"knee-arthroscopy.html": {
+"ar": {
+"all": [
+{
+"d": "5:06",
+"f": "video/arth_ar.mp4",
+"s": 306
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "5:06",
+"f": "video/arth_ar.mp4",
+"s": 306
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:49",
+"f": "video/arth_en.mp4",
+"s": 229
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:49",
+"f": "video/arth_en.mp4",
+"s": 229
+}
+},
+"he": {
+"all": [
+{
+"d": "3:51",
+"f": "video/arth_he.mp4",
+"s": 231
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:51",
+"f": "video/arth_he.mp4",
+"s": 231
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:05",
+"f": "video/arth_ru.mp4",
+"s": 245
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "4:05",
+"f": "video/arth_ru.mp4",
+"s": 245
+}
+}
+},
+"knee-path.html": {
+"ar": {
+"all": [
+{
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+],
+"main": {
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+},
+"en": {
+"all": [
+{
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+],
+"main": {
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+},
+"he": {
+"all": [
+{
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+],
+"main": {
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+},
+"ru": {
+"all": [
+{
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+],
+"main": {
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+}
+},
+"kyphoplasty.html": {
+"ar": {
+"all": [
+{
+"d": "4:34",
+"f": "video/kyphoplasty_ar.mp4",
+"s": 274
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:34",
+"f": "video/kyphoplasty_ar.mp4",
+"s": 274
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:59",
+"f": "video/kyphoplasty_en.mp4",
+"s": 239
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:59",
+"f": "video/kyphoplasty_en.mp4",
+"s": 239
+}
+},
+"he": {
+"all": [
+{
+"d": "3:52",
+"f": "video/kyphoplasty_he.mp4",
+"s": 232
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:52",
+"f": "video/kyphoplasty_he.mp4",
+"s": 232
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:51",
+"f": "video/kyphoplasty_ru.mp4",
+"s": 231
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:51",
+"f": "video/kyphoplasty_ru.mp4",
+"s": 231
+}
+}
+},
+"laminectomy.html": {
+"ar": {
+"all": [
+{
+"d": "5:20",
+"f": "video/laminectomy_ar.mp4",
+"s": 320
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "5:20",
+"f": "video/laminectomy_ar.mp4",
+"s": 320
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "4:28",
+"f": "video/laminectomy_en.mp4",
+"s": 268
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "4:28",
+"f": "video/laminectomy_en.mp4",
+"s": 268
+}
+},
+"he": {
+"all": [
+{
+"d": "4:24",
+"f": "video/laminectomy_he.mp4",
+"s": 264
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "4:24",
+"f": "video/laminectomy_he.mp4",
+"s": 264
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:42",
+"f": "video/laminectomy_ru.mp4",
+"s": 282
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "4:42",
+"f": "video/laminectomy_ru.mp4",
+"s": 282
+}
+}
+},
+"log-roll.html": {
+"ar": {
+"all": [
+{
+"d": "2:53",
+"f": "video/logroll_ar.mp4",
+"s": 173
+}
+],
+"main": {
+"d": "2:53",
+"f": "video/logroll_ar.mp4",
+"s": 173
+}
+},
+"en": {
+"all": [
+{
+"d": "2:28",
+"f": "video/logroll_en.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "2:28",
+"f": "video/logroll_en.mp4",
+"s": 148
+}
+},
+"he": {
+"all": [
+{
+"d": "2:30",
+"f": "video/logroll_he.mp4",
+"s": 150
+}
+],
+"main": {
+"d": "2:30",
+"f": "video/logroll_he.mp4",
+"s": 150
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:34",
+"f": "video/logroll_ru.mp4",
+"s": 154
+}
+],
+"main": {
+"d": "2:34",
+"f": "video/logroll_ru.mp4",
+"s": 154
+}
+}
+},
+"osteosynthesis.html": {
+"ar": {
+"all": [
+{
+"d": "4:00",
+"f": "video/osteo_ar.mp4",
+"s": 240
+},
+{
+"d": "4:03",
+"f": "video/stage_ar.mp4",
+"s": 243
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "4:05",
+"f": "video/tibplat_ar.mp4",
+"s": 245
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:00",
+"f": "video/osteo_ar.mp4",
+"s": 240
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:36",
+"f": "video/osteo_en.mp4",
+"s": 216
+},
+{
+"d": "3:31",
+"f": "video/stage_en.mp4",
+"s": 211
+},
+{
+"d": "3:45",
+"f": "video/tibplat_en.mp4",
+"s": 225
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:36",
+"f": "video/osteo_en.mp4",
+"s": 216
+}
+},
+"he": {
+"all": [
+{
+"d": "3:29",
+"f": "video/osteo_he.mp4",
+"s": 209
+},
+{
+"d": "3:40",
+"f": "video/stage_he.mp4",
+"s": 220
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "3:53",
+"f": "video/tibplat_he.mp4",
+"s": 233
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:29",
+"f": "video/osteo_he.mp4",
+"s": 209
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:36",
+"f": "video/osteo_ru.mp4",
+"s": 216
+},
+{
+"d": "3:43",
+"f": "video/stage_ru.mp4",
+"s": 223
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "3:49",
+"f": "video/tibplat_ru.mp4",
+"s": 229
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:36",
+"f": "video/osteo_ru.mp4",
+"s": 216
+}
+}
+},
+"oxygen-sleep.html": {
+"ar": {
+"all": [
+{
+"d": "3:46",
+"f": "video/o2_ar.mp4",
+"s": 226
+}
+],
+"main": {
+"d": "3:46",
+"f": "video/o2_ar.mp4",
+"s": 226
+}
+},
+"en": {
+"all": [
+{
+"d": "3:15",
+"f": "video/o2_en.mp4",
+"s": 195
+}
+],
+"main": {
+"d": "3:15",
+"f": "video/o2_en.mp4",
+"s": 195
+}
+},
+"he": {
+"all": [
+{
+"d": "3:17",
+"f": "video/o2_he.mp4",
+"s": 197
+}
+],
+"main": {
+"d": "3:17",
+"f": "video/o2_he.mp4",
+"s": 197
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:24",
+"f": "video/o2_ru.mp4",
+"s": 204
+}
+],
+"main": {
+"d": "3:24",
+"f": "video/o2_ru.mp4",
+"s": 204
+}
+}
+},
+"pain.html": {
+"ar": {
+"all": [
+{
+"d": "3:40",
+"f": "video/pain_ar.mp4",
+"s": 220
+}
+],
+"main": {
+"d": "3:40",
+"f": "video/pain_ar.mp4",
+"s": 220
+}
+},
+"en": {
+"all": [
+{
+"d": "3:18",
+"f": "video/pain_en.mp4",
+"s": 198
+}
+],
+"main": {
+"d": "3:18",
+"f": "video/pain_en.mp4",
+"s": 198
+}
+},
+"he": {
+"all": [
+{
+"d": "3:16",
+"f": "video/pain_he.mp4",
+"s": 196
+}
+],
+"main": {
+"d": "3:16",
+"f": "video/pain_he.mp4",
+"s": 196
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:26",
+"f": "video/pain_ru.mp4",
+"s": 206
+}
+],
+"main": {
+"d": "3:26",
+"f": "video/pain_ru.mp4",
+"s": 206
+}
+}
+},
+"postop.html": {
+"ar": {
+"all": [
+{
+"d": "3:34",
+"f": "video/postop_ar.mp4",
+"s": 214
+}
+],
+"main": {
+"d": "3:34",
+"f": "video/postop_ar.mp4",
+"s": 214
+}
+},
+"en": {
+"all": [
+{
+"d": "3:00",
+"f": "video/postop_en.mp4",
+"s": 180
+}
+],
+"main": {
+"d": "3:00",
+"f": "video/postop_en.mp4",
+"s": 180
+}
+},
+"he": {
+"all": [
+{
+"d": "2:53",
+"f": "video/postop_he.mp4",
+"s": 173
+}
+],
+"main": {
+"d": "2:53",
+"f": "video/postop_he.mp4",
+"s": 173
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:10",
+"f": "video/postop_ru.mp4",
+"s": 190
+}
+],
+"main": {
+"d": "3:10",
+"f": "video/postop_ru.mp4",
+"s": 190
+}
+}
+},
+"preop.html": {
+"ar": {
+"all": [
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+}
+},
+"he": {
+"all": [
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+}
+},
+"ru": {
+"all": [
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+}
+}
+},
+"pressure-sores.html": {
+"ar": {
+"all": [
+{
+"d": "3:30",
+"f": "video/press_ar.mp4",
+"s": 210
+},
+{
+"d": "4:31",
+"f": "video/turn_ar.mp4",
+"s": 271
+}
+],
+"main": {
+"d": "3:30",
+"f": "video/press_ar.mp4",
+"s": 210
+}
+},
+"en": {
+"all": [
+{
+"d": "3:07",
+"f": "video/press_en.mp4",
+"s": 187
+},
+{
+"d": "4:15",
+"f": "video/turn_en.mp4",
+"s": 255
+}
+],
+"main": {
+"d": "3:07",
+"f": "video/press_en.mp4",
+"s": 187
+}
+},
+"he": {
+"all": [
+{
+"d": "3:11",
+"f": "video/press_he.mp4",
+"s": 191
+},
+{
+"d": "3:55",
+"f": "video/turn_he.mp4",
+"s": 235
+}
+],
+"main": {
+"d": "3:11",
+"f": "video/press_he.mp4",
+"s": 191
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:20",
+"f": "video/press_ru.mp4",
+"s": 200
+},
+{
+"d": "4:17",
+"f": "video/turn_ru.mp4",
+"s": 257
+}
+],
+"main": {
+"d": "3:20",
+"f": "video/press_ru.mp4",
+"s": 200
+}
+}
+},
+"purulent-infection.html": {
+"ar": {
+"all": [
+{
+"d": "5:50",
+"f": "video/piv_ar.mp4",
+"s": 350
+}
+],
+"main": {
+"d": "5:50",
+"f": "video/piv_ar.mp4",
+"s": 350
+}
+},
+"en": {
+"all": [
+{
+"d": "4:56",
+"f": "video/piv_en.mp4",
+"s": 296
+}
+],
+"main": {
+"d": "4:56",
+"f": "video/piv_en.mp4",
+"s": 296
+}
+},
+"he": {
+"all": [
+{
+"d": "5:12",
+"f": "video/piv_he.mp4",
+"s": 312
+}
+],
+"main": {
+"d": "5:12",
+"f": "video/piv_he.mp4",
+"s": 312
+}
+},
+"ru": {
+"all": [
+{
+"d": "5:17",
+"f": "video/piv_ru.mp4",
+"s": 317
+}
+],
+"main": {
+"d": "5:17",
+"f": "video/piv_ru.mp4",
+"s": 317
+}
+}
+},
+"rehab.html": {
+"ar": {
+"all": [
+{
+"d": "3:39",
+"f": "video/rehabv_ar.mp4",
+"s": 219
+}
+],
+"main": {
+"d": "3:39",
+"f": "video/rehabv_ar.mp4",
+"s": 219
+}
+},
+"en": {
+"all": [
+{
+"d": "3:09",
+"f": "video/rehabv_en.mp4",
+"s": 189
+}
+],
+"main": {
+"d": "3:09",
+"f": "video/rehabv_en.mp4",
+"s": 189
+}
+},
+"he": {
+"all": [
+{
+"d": "3:02",
+"f": "video/rehabv_he.mp4",
+"s": 182
+}
+],
+"main": {
+"d": "3:02",
+"f": "video/rehabv_he.mp4",
+"s": 182
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:58",
+"f": "video/rehabv_ru.mp4",
+"s": 178
+}
+],
+"main": {
+"d": "2:58",
+"f": "video/rehabv_ru.mp4",
+"s": 178
+}
+}
+},
+"rotator-cuff.html": {
+"ar": {
+"all": [
+{
+"d": "2:57",
+"f": "video/cuff_ar.mp4",
+"s": 177
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "2:57",
+"f": "video/cuff_ar.mp4",
+"s": 177
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "2:29",
+"f": "video/cuff_en.mp4",
+"s": 149
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "2:29",
+"f": "video/cuff_en.mp4",
+"s": 149
+}
+},
+"he": {
+"all": [
+{
+"d": "2:26",
+"f": "video/cuff_he.mp4",
+"s": 146
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "2:26",
+"f": "video/cuff_he.mp4",
+"s": 146
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:29",
+"f": "video/cuff_ru.mp4",
+"s": 149
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "2:29",
+"f": "video/cuff_ru.mp4",
+"s": 149
+}
+}
+},
+"shoulder-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "4:09",
+"f": "video/shoulder_ar.mp4",
+"s": 249
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:09",
+"f": "video/shoulder_ar.mp4",
+"s": 249
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:33",
+"f": "video/shoulder_en.mp4",
+"s": 213
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:33",
+"f": "video/shoulder_en.mp4",
+"s": 213
+}
+},
+"he": {
+"all": [
+{
+"d": "4:00",
+"f": "video/shoulder_he.mp4",
+"s": 240
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "4:00",
+"f": "video/shoulder_he.mp4",
+"s": 240
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:42",
+"f": "video/shoulder_ru.mp4",
+"s": 222
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:42",
+"f": "video/shoulder_ru.mp4",
+"s": 222
+}
+}
+},
+"shoulder-path.html": {
+"ar": {
+"all": [
+{
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+],
+"main": {
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+},
+"en": {
+"all": [
+{
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+],
+"main": {
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+},
+"he": {
+"all": [
+{
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+],
+"main": {
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+},
+"ru": {
+"all": [
+{
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+],
+"main": {
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+}
+},
+"shoulder-replacement.html": {
+"ar": {
+"all": [
+{
+"d": "4:42",
+"f": "video/shrepl_ar.mp4",
+"s": 282
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:42",
+"f": "video/shrepl_ar.mp4",
+"s": 282
+}
+},
+"en": {
+"all": [
+{
+"d": "3:56",
+"f": "video/shrepl_en.mp4",
+"s": 236
+},
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:56",
+"f": "video/shrepl_en.mp4",
+"s": 236
+}
+},
+"he": {
+"all": [
+{
+"d": "4:08",
+"f": "video/shrepl_he.mp4",
+"s": 248
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "4:08",
+"f": "video/shrepl_he.mp4",
+"s": 248
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:58",
+"f": "video/shrepl_ru.mp4",
+"s": 238
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:58",
+"f": "video/shrepl_ru.mp4",
+"s": 238
+}
+}
+},
+"spine-other.html": {
+"ar": {
+"all": [
+{
+"d": "3:35",
+"f": "video/acdf_ar.mp4",
+"s": 215
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "3:35",
+"f": "video/acdf_ar.mp4",
+"s": 215
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:50",
+"f": "video/acdf_en.mp4",
+"s": 230
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:50",
+"f": "video/acdf_en.mp4",
+"s": 230
+}
+},
+"he": {
+"all": [
+{
+"d": "3:00",
+"f": "video/acdf_he.mp4",
+"s": 180
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:00",
+"f": "video/acdf_he.mp4",
+"s": 180
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:04",
+"f": "video/acdf_ru.mp4",
+"s": 184
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:04",
+"f": "video/acdf_ru.mp4",
+"s": 184
+}
+}
+},
+"spine-path.html": {
+"ar": {
+"all": [
+{
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+],
+"main": {
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+},
+"en": {
+"all": [
+{
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+],
+"main": {
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+},
+"he": {
+"all": [
+{
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+],
+"main": {
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+},
+"ru": {
+"all": [
+{
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+],
+"main": {
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+}
+},
+"swelling.html": {
+"ar": {
+"all": [
+{
+"d": "2:43",
+"f": "video/swell_ar.mp4",
+"s": 163
+}
+],
+"main": {
+"d": "2:43",
+"f": "video/swell_ar.mp4",
+"s": 163
+}
+},
+"en": {
+"all": [
+{
+"d": "2:19",
+"f": "video/swell_en.mp4",
+"s": 139
+}
+],
+"main": {
+"d": "2:19",
+"f": "video/swell_en.mp4",
+"s": 139
+}
+},
+"he": {
+"all": [
+{
+"d": "2:24",
+"f": "video/swell_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "2:24",
+"f": "video/swell_he.mp4",
+"s": 144
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:34",
+"f": "video/swell_ru.mp4",
+"s": 154
+}
+],
+"main": {
+"d": "2:34",
+"f": "video/swell_ru.mp4",
+"s": 154
+}
+}
+},
+"thr-anterior.html": {
+"ar": {
+"all": [
+{
+"d": "4:58",
+"f": "video/thr_anterior_ar.mp4",
+"s": 298
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "1:44",
+"f": "video/stairs_ar.mp4",
+"s": 104
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:58",
+"f": "video/thr_anterior_ar.mp4",
+"s": 298
+}
+},
+"en": {
+"all": [
+{
+"d": "4:37",
+"f": "video/thr_anterior_en.mp4",
+"s": 277
+},
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "1:27",
+"f": "video/stairs_en.mp4",
+"s": 87
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "4:37",
+"f": "video/thr_anterior_en.mp4",
+"s": 277
+}
+},
+"he": {
+"all": [
+{
+"d": "4:33",
+"f": "video/thr_anterior_he.mp4",
+"s": 273
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "1:31",
+"f": "video/stairs_he.mp4",
+"s": 91
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "4:33",
+"f": "video/thr_anterior_he.mp4",
+"s": 273
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:30",
+"f": "video/thr_anterior_ru.mp4",
+"s": 210
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "1:28",
+"f": "video/stairs_ru.mp4",
+"s": 88
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:30",
+"f": "video/thr_anterior_ru.mp4",
+"s": 210
+}
+}
+},
+"thr-home.html": {
+"ar": {
+"all": [
+{
+"d": "5:58",
+"f": "video/thrhome_ar.mp4",
+"s": 358
+}
+],
+"main": {
+"d": "5:58",
+"f": "video/thrhome_ar.mp4",
+"s": 358
+}
+},
+"en": {
+"all": [
+{
+"d": "4:53",
+"f": "video/thrhome_en.mp4",
+"s": 293
+}
+],
+"main": {
+"d": "4:53",
+"f": "video/thrhome_en.mp4",
+"s": 293
+}
+},
+"he": {
+"all": [
+{
+"d": "5:12",
+"f": "video/thrhome_he.mp4",
+"s": 312
+}
+],
+"main": {
+"d": "5:12",
+"f": "video/thrhome_he.mp4",
+"s": 312
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:56",
+"f": "video/thrhome_ru.mp4",
+"s": 296
+}
+],
+"main": {
+"d": "4:56",
+"f": "video/thrhome_ru.mp4",
+"s": 296
+}
+}
+},
+"thr.html": {
+"ar": {
+"all": [
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "4:33",
+"f": "video/thr2v_ar.mp4",
+"s": 273
+},
+{
+"d": "4:12",
+"f": "video/pjv_ar.mp4",
+"s": 252
+},
+{
+"d": "4:30",
+"f": "video/thr3av_ar.mp4",
+"s": 270
+},
+{
+"d": "4:13",
+"f": "video/thr3bv_ar.mp4",
+"s": 253
+},
+{
+"d": "1:44",
+"f": "video/stairs_ar.mp4",
+"s": 104
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "4:33",
+"f": "video/thr2v_ar.mp4",
+"s": 273
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "3:53",
+"f": "video/thr2v_en.mp4",
+"s": 233
+},
+{
+"d": "3:36",
+"f": "video/pjv_en.mp4",
+"s": 216
+},
+{
+"d": "4:00",
+"f": "video/thr3av_en.mp4",
+"s": 240
+},
+{
+"d": "3:30",
+"f": "video/thr3bv_en.mp4",
+"s": 210
+},
+{
+"d": "1:27",
+"f": "video/stairs_en.mp4",
+"s": 87
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "3:53",
+"f": "video/thr2v_en.mp4",
+"s": 233
+}
+},
+"he": {
+"all": [
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "3:49",
+"f": "video/thr2v_he.mp4",
+"s": 229
+},
+{
+"d": "3:21",
+"f": "video/pjv_he.mp4",
+"s": 201
+},
+{
+"d": "3:56",
+"f": "video/thr3av_he.mp4",
+"s": 236
+},
+{
+"d": "3:30",
+"f": "video/thr3bv_he.mp4",
+"s": 210
+},
+{
+"d": "1:31",
+"f": "video/stairs_he.mp4",
+"s": 91
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:49",
+"f": "video/thr2v_he.mp4",
+"s": 229
+}
+},
+"ru": {
+"all": [
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "3:52",
+"f": "video/thr2v_ru.mp4",
+"s": 232
+},
+{
+"d": "2:52",
+"f": "video/pjv_ru.mp4",
+"s": 172
+},
+{
+"d": "4:02",
+"f": "video/thr3av_ru.mp4",
+"s": 242
+},
+{
+"d": "3:26",
+"f": "video/thr3bv_ru.mp4",
+"s": 206
+},
+{
+"d": "1:28",
+"f": "video/stairs_ru.mp4",
+"s": 88
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "3:52",
+"f": "video/thr2v_ru.mp4",
+"s": 232
+}
+}
+},
+"tkr.html": {
+"ar": {
+"all": [
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "7:21",
+"f": "video/tkr_ar.mp4",
+"s": 441
+},
+{
+"d": "4:12",
+"f": "video/pjv_ar.mp4",
+"s": 252
+},
+{
+"d": "1:44",
+"f": "video/stairs_ar.mp4",
+"s": 104
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "7:21",
+"f": "video/tkr_ar.mp4",
+"s": 441
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "6:05",
+"f": "video/tkr_en.mp4",
+"s": 365
+},
+{
+"d": "3:36",
+"f": "video/pjv_en.mp4",
+"s": 216
+},
+{
+"d": "1:27",
+"f": "video/stairs_en.mp4",
+"s": 87
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "6:05",
+"f": "video/tkr_en.mp4",
+"s": 365
+}
+},
+"he": {
+"all": [
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "6:15",
+"f": "video/tkr_he.mp4",
+"s": 375
+},
+{
+"d": "3:21",
+"f": "video/pjv_he.mp4",
+"s": 201
+},
+{
+"d": "1:31",
+"f": "video/stairs_he.mp4",
+"s": 91
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "6:15",
+"f": "video/tkr_he.mp4",
+"s": 375
+}
+},
+"ru": {
+"all": [
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "6:13",
+"f": "video/tkr_ru.mp4",
+"s": 373
+},
+{
+"d": "2:52",
+"f": "video/pjv_ru.mp4",
+"s": 172
+},
+{
+"d": "1:28",
+"f": "video/stairs_ru.mp4",
+"s": 88
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "6:13",
+"f": "video/tkr_ru.mp4",
+"s": 373
+}
+}
+},
+"walker.html": {
+"ar": {
+"all": [
+{
+"d": "3:02",
+"f": "video/walker_ar.mp4",
+"s": 182
+}
+],
+"main": {
+"d": "3:02",
+"f": "video/walker_ar.mp4",
+"s": 182
+}
+},
+"en": {
+"all": [
+{
+"d": "2:38",
+"f": "video/walker_en.mp4",
+"s": 158
+}
+],
+"main": {
+"d": "2:38",
+"f": "video/walker_en.mp4",
+"s": 158
+}
+},
+"he": {
+"all": [
+{
+"d": "2:44",
+"f": "video/walker_he.mp4",
+"s": 164
+}
+],
+"main": {
+"d": "2:44",
+"f": "video/walker_he.mp4",
+"s": 164
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:48",
+"f": "video/walker_ru.mp4",
+"s": 168
+}
+],
+"main": {
+"d": "2:48",
+"f": "video/walker_ru.mp4",
+"s": 168
+}
+}
+},
+"why-wait.html": {
+"ar": {
+"all": [
+{
+"d": "3:51",
+"f": "video/wait_ar.mp4",
+"s": 231
+}
+],
+"main": {
+"d": "3:51",
+"f": "video/wait_ar.mp4",
+"s": 231
+}
+},
+"en": {
+"all": [
+{
+"d": "3:24",
+"f": "video/wait_en.mp4",
+"s": 204
+}
+],
+"main": {
+"d": "3:24",
+"f": "video/wait_en.mp4",
+"s": 204
+}
+},
+"he": {
+"all": [
+{
+"d": "3:16",
+"f": "video/wait_he.mp4",
+"s": 196
+}
+],
+"main": {
+"d": "3:16",
+"f": "video/wait_he.mp4",
+"s": 196
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:26",
+"f": "video/wait_ru.mp4",
+"s": 206
+}
+],
+"main": {
+"d": "3:26",
+"f": "video/wait_ru.mp4",
+"s": 206
+}
+}
+},
+"wrist-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "3:01",
+"f": "video/wrist_ar.mp4",
+"s": 181
+},
+{
+"d": "11:48",
+"f": "video/preopv_ar.mp4",
+"s": 708
+},
+{
+"d": "2:35",
+"f": "video/opday_ar.mp4",
+"s": 155
+}
+],
+"main": {
+"d": "3:01",
+"f": "video/wrist_ar.mp4",
+"s": 181
+}
+},
+"en": {
+"all": [
+{
+"d": "14:12",
+"f": "video/preopv_en.mp4",
+"s": 852
+},
+{
+"d": "2:37",
+"f": "video/wrist_en.mp4",
+"s": 157
+},
+{
+"d": "2:20",
+"f": "video/opday_en.mp4",
+"s": 140
+}
+],
+"main": {
+"d": "2:37",
+"f": "video/wrist_en.mp4",
+"s": 157
+}
+},
+"he": {
+"all": [
+{
+"d": "3:00",
+"f": "video/wrist_he.mp4",
+"s": 180
+},
+{
+"d": "10:58",
+"f": "video/preopv_he.mp4",
+"s": 658
+},
+{
+"d": "2:24",
+"f": "video/opday_he.mp4",
+"s": 144
+}
+],
+"main": {
+"d": "3:00",
+"f": "video/wrist_he.mp4",
+"s": 180
+}
+},
+"ru": {
+"all": [
+{
+"d": "2:58",
+"f": "video/wrist_ru.mp4",
+"s": 178
+},
+{
+"d": "10:31",
+"f": "video/preopv_ru.mp4",
+"s": 631
+},
+{
+"d": "2:28",
+"f": "video/opday_ru.mp4",
+"s": 148
+}
+],
+"main": {
+"d": "2:58",
+"f": "video/wrist_ru.mp4",
+"s": 178
+}
+}
+},
+"wrist-path.html": {
+"ar": {
+"all": [
+{
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+],
+"main": {
+"d": "0:53",
+"f": "video/intro_ar.mp4",
+"s": 53
+}
+},
+"en": {
+"all": [
+{
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+],
+"main": {
+"d": "0:46",
+"f": "video/intro_en.mp4",
+"s": 46
+}
+},
+"he": {
+"all": [
+{
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+],
+"main": {
+"d": "0:49",
+"f": "video/intro_he.mp4",
+"s": 49
+}
+},
+"ru": {
+"all": [
+{
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+],
+"main": {
+"d": "0:44",
+"f": "video/intro_ru.mp4",
+"s": 44
+}
+}
+}
+}

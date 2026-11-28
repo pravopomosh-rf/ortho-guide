@@ -108,8 +108,8 @@ document.querySelectorAll('main section.danger').forEach(function(sec){if(!sec.q
 /* фото страницы: шапка с фото, фото-обложка, прозрачный фон разделов, плавное появление */
 (function(){
 var pg=(location.pathname.match(/ops\/([a-z0-9-]+)\.html/)||[])[1];if(!pg||pg=='sitemap')return;
-var OWN=['achilles-repair','admission','drain','after-surgery','breathing','cellulitis','cpe-vre','delirium','diabetic-foot','dressings','durotomy','falls','log-roll','osteosynthesis','pain','postop','pressure-sores','purulent-infection','shoulder-fracture','spine-other','swelling','thr-home','walker','why-wait','wrist-fracture','rehab'];
-var SEC={'after-anaesthesia':'sec_after','shoulder-replacement':'p/sec_arm','thr':'sec_hip','thr-anterior':'sec_hip','hip-fracture':'sec_hip','tkr':'sec_knee','knee-arthroscopy':'sec_knee','rotator-cuff':'p/shoulder-fracture','ankle-fracture':'p/sec_leg','amputation':'sec_after','laminectomy':'sec_spine','fusion-discectomy':'sec_spine','kyphoplasty':'sec_spine','oxygen-sleep':'sec_after','enoxaparin-injections':'sec_home','preop':'sec_preop'};
+var OWN=['achilles-repair','admission','drain','after-surgery','breathing','cellulitis','cpe-vre','delirium','diabetic-foot','dressings','durotomy','falls','log-roll','osteosynthesis','pain','postop','pressure-sores','purulent-infection','shoulder-fracture','spine-other','swelling','thr-home','walker','why-wait','wrist-fracture','rehab','enoxaparin-injections'];
+var SEC={'after-anaesthesia':'sec_after','shoulder-replacement':'p/sec_arm','thr':'sec_hip','thr-anterior':'sec_hip','hip-fracture':'sec_hip','tkr':'sec_knee','knee-arthroscopy':'sec_knee','rotator-cuff':'p/shoulder-fracture','ankle-fracture':'p/sec_leg','amputation':'sec_after','laminectomy':'sec_spine','fusion-discectomy':'sec_spine','kyphoplasty':'sec_spine','oxygen-sleep':'sec_after','preop':'sec_preop'};
 var f=OWN.indexOf(pg)>=0?'p/'+pg:SEC[pg];if(!f)return;
 var u='../media/img/'+f+'.webp';
 document.body.style.setProperty('--ph','url("'+new URL(u,location.href).href+'")');document.body.classList.add('hasph');
@@ -124,3 +124,12 @@ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduc
 var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var s=e.target;s.style.backgroundImage='url("'+s.dataset.bg+'")';io.unobserve(s)}})},{rootMargin:'400px 0px'}):null;
 L.forEach(function(im){var s=document.createElement('span');s.className='bgi';var a=im.getAttribute('alt');if(a){s.setAttribute('role','img');s.setAttribute('aria-label',a)}else s.setAttribute('aria-hidden','true');
 s.dataset.bg=new URL(im.getAttribute('src'),location.href).href;im.parentNode.replaceChild(s,im);if(io)io.observe(s);else s.style.backgroundImage='url("'+s.dataset.bg+'")'})})();
+
+/* 28.11 (аудит Gemini): на постере нарисована кнопка «▶ Видео · м:сс», а панель плеера её перекрывала. До запуска панель скрыта: клик/Enter по постеру — воспроизведение, затем обычные элементы управления */
+(function(){var LB={ru:'Смотреть видео',he:'צפייה בסרטון',ar:'مشاهدة الفيديو',en:'Watch the video',am:'ቪዲዮ ይመልከቱ'};
+document.querySelectorAll('video.vid[poster]').forEach(function(v){if(v.classList.contains('hero'))return;var d=v.closest('[data-l]'),l=d?d.getAttribute('data-l'):'he';
+v.removeAttribute('controls');v.setAttribute('tabindex','0');v.setAttribute('role','button');v.setAttribute('aria-label',LB[l]||LB.he);v.style.cursor='pointer';
+var done=0;function go(e){if(done)return;done=1;if(e&&e.preventDefault)e.preventDefault();v.controls=true;v.removeAttribute('role');v.removeAttribute('aria-label');v.style.cursor='';var p=v.play();if(p&&p.catch)p.catch(function(){})}
+v.addEventListener('click',go);v.addEventListener('keydown',function(e){if(e.key=='Enter'||e.key==' ')go(e)});v.addEventListener('play',function(){if(!done){done=1;v.controls=true;v.removeAttribute('role');v.removeAttribute('aria-label');v.style.cursor=''}})})})();
+/* 28.11: у каждого языкового блока — свой lang (правильные переносы hyphens:auto, озвучка экранного диктора) */
+document.querySelectorAll('[data-l]').forEach(function(e){var l=e.getAttribute('data-l');if(l&&!e.lang)e.lang=l});
