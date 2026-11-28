@@ -123,7 +123,7 @@ var css='.gnav{position:sticky;top:0;z-index:60;display:flex;gap:8px;align-items
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 var MIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>';
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function link(h,l){return B+h+'#lang='+l}
+function link(h,l){var a=h.split('#');return B+a[0]+'#lang='+l+(a[1]?'&'+a[1]:'')}
 function tags(e,t){return (e.p?'<span class="gtag p">'+t.path+'</span>':'')+(e.v?'<span class="gtag">▶ '+t.vid+'</span>':'')}
 function resHTML(r,l,t){var a=r.filter(function(x){return !x.rel}),b=r.filter(function(x){return x.rel});return li(a,l,t)+(b.length?'<h3>'+t.near+'</h3>'+li(b,l,t):'')}
 function li(r,l,t){return '<ul class="gres">'+r.map(function(x){var e=x.o.e;return '<li><a href="'+link(e.h,l)+'"><b>'+esc(e.t)+tags(e,t)+'</b><small>'+esc(e.s)+(x.head?' · '+t.in+' «'+esc(x.head)+'»':'')+'</small></a></li>'}).join('')+'</ul>'}

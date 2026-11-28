@@ -40,10 +40,10 @@ for L in LS:
         items = []
         pb = re.search(r'<a class="pathbar" href="([^"#]*)#lang=%s"[^>]*>.*?<b>(.*?)</b>' % L, body, re.S)
         if pb: items.append({'t': T(pb.group(2)), 'h': pb.group(1), 'p': 1})
-        for c in re.finditer(r'<a class="pc( vd)?" href="([^"#]*)#lang=%s(?:&amp;[^"]*)?">.*?<span class="pt">(.*?)</span>' % L, body, re.S):
-            # 28.11: наличие видео — из единого источника media/vmeta.json (tools/vmeta.py)
+        for c in re.finditer(r'<a class="pc( vd)?" href="([^"#]*)#lang=%s(?:&amp;([^"]*))?">.*?<span class="pt">(.*?)</span>' % L, body, re.S):
+            # 28.11: наличие видео — из единого источника media/vmeta.json (tools/vmeta.py); якорь to=… — отдельная тема
             hv = VM.get(c.group(2).split('/')[-1], {}).get(L)
-            items.append({'t': T(c.group(3)), 'h': c.group(2), 'v': 1 if hv else 0})
+            items.append({'t': T(c.group(4)), 'h': c.group(2) + ('#' + c.group(3) if c.group(3) else ''), 'v': 1 if hv else 0})
         # маршруты, которых нет на главной (например, запястье) — в свой раздел
         for pn, sk in EXTRA.items():
             if sk == key and pn in pages and not any(x['h'] == 'ops/' + pn for x in items):
@@ -58,7 +58,7 @@ for L in LS:
             h1 = re.search(r'<h1>(.*?)</h1>', block_h(pages[pn], L), re.S)
             if h1: seen['ops/' + pn] = (rt[L], {'t': T(h1.group(1)), 'h': 'ops/' + pn})
     for h, (st, it) in seen.items():
-        name = h.split('/')[-1]; s = pages.get(name)
+        name = h.split('/')[-1].split('#')[0]; s = pages.get(name)
         heads = []
         if s:
             b = block(s, L)
