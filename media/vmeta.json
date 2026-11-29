@@ -3449,6 +3449,64 @@
 }
 }
 },
+"tibia-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "4:17",
+"f": "video/tib_ar.mp4",
+"s": 257
+}
+],
+"main": {
+"d": "4:17",
+"f": "video/tib_ar.mp4",
+"s": 257
+}
+},
+"en": {
+"all": [
+{
+"d": "4:05",
+"f": "video/tib_en.mp4",
+"s": 245
+}
+],
+"main": {
+"d": "4:05",
+"f": "video/tib_en.mp4",
+"s": 245
+}
+},
+"he": {
+"all": [
+{
+"d": "4:05",
+"f": "video/tib_he.mp4",
+"s": 245
+}
+],
+"main": {
+"d": "4:05",
+"f": "video/tib_he.mp4",
+"s": 245
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:59",
+"f": "video/tib_ru.mp4",
+"s": 239
+}
+],
+"main": {
+"d": "3:59",
+"f": "video/tib_ru.mp4",
+"s": 239
+}
+}
+},
 "tkr.html": {
 "ar": {
 "all": [
