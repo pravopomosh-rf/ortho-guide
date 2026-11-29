@@ -23,3 +23,6 @@ https://www.pharmacytimes.com/view/fda-requires-class-wide-glp-1-ra-labeling-cha
 https://www.ema.europa.eu/et/node/289187
 https://www.gov.il/BlobFolder/policy/sbn02-2026/he/files_circulars_sbn_sbn02-2026.pdf
 https://www.gov.il/BlobFolder/policy/mk04-2026/he/files_circulars_mk_mk04-2026.pdf
+https://www.orthoinfo.org/recovery/how-to-use-crutches-canes-and-walkers/
+https://www.gov.il/BlobFolder/policy/nd263-2026/he/files_circulars_nd_nd263-2026.pdf
+https://www.gov.il/BlobFolder/policy/nd257-2026/he/files_circulars_nd_nd257-2026.pdf
