@@ -336,3 +336,15 @@ a.maplink span{text-decoration:underline;text-underline-offset:3px}
 .hvw{position:relative}.hvw .hero.hv{margin-bottom:2px}
 .hvp{position:absolute;bottom:12px;inset-inline-end:12px;font:600 13px/1 system-ui,sans-serif;padding:8px 12px;border:0;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
 .hvp:hover{background:rgba(0,0,0,.75)}.hvp:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* 29.11: читаемость — мелкий текст ≥15–16px, кнопки ≥48px */
+.stnav a{font-size:16px;min-height:48px;padding:7px 14px 7px 8px}
+.stnav b{width:28px;height:28px;font-size:15px}
+a.pc .chip{font-size:15px}
+a.pc .pt{font-size:17px}
+.hvp{font-size:16px;min-height:48px;padding:10px 16px}
+.pathbar .pwi{font-size:15px}
+.qlinks a{font-size:16px;min-height:48px;display:inline-flex;align-items:center}
+.qlinks b{font-size:16px;color:var(--ink2)}
+.herocap,.ill,figcaption{font-size:16px}
+.srr small,.srn{font-size:16px}
+a.totop{font-size:16px;min-height:48px;display:inline-flex;align-items:center}
