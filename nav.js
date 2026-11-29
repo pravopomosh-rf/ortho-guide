@@ -185,9 +185,11 @@ function open(mode){var l=lang(),t=TX[l];if(ov)close();var menu=!mode;opener=doc
  /* ссылка внутри — закрыть окно (иначе переход по #якорю на той же странице оставляет его открытым) */
  ov.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a&&a.getAttribute('href')!='#'){close();try{if(history.state&&history.state.gnav)history.replaceState(null,'')}catch(_){}}});
  ov.querySelector('.gx').addEventListener('click',function(){history.state&&history.state.gnav?history.back():close()});
- ov.addEventListener('keydown',function(e){if(e.key=='Escape')ov.querySelector('.gx').click()});
+ ov.addEventListener('keydown',function(e){if(e.key=='Escape'){ov.querySelector('.gx').click();return}
+  /* Tab не уходит из окна */
+  if(e.key=='Tab'){var f=[].filter.call(ov.querySelectorAll('a[href],button,input,[tabindex]:not([tabindex="-1"])'),function(x){return !x.disabled&&x.offsetParent!==null});if(!f.length)return;var i=f.indexOf(document.activeElement);if(e.shiftKey&&(i<=0)){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&(i==-1||i==f.length-1)){e.preventDefault();f[0].focus()}}});
  try{history.pushState({gnav:1},'')}catch(_){}
- if(mode=='mic'){ov.querySelector('.gmic').click()}else if(inp)inp.focus()}
+ if(mode=='mic'){ov.querySelector('.gmic').click()}else if(inp)inp.focus();else{try{ov.querySelector('.gx').focus({preventScroll:true})}catch(_){}}}
 function close(){if(!ov)return;ov.remove();ov=null;document.body.classList.remove('gopen');try{if(opener&&opener.isConnected&&opener.focus)opener.focus({preventScroll:true})}catch(_){}opener=null}
 window.addEventListener('popstate',function(){if(ov)close()});
 function bar(){var l=lang(),t=TX[l];var b=document.querySelector('.gnav');if(!b){b=document.createElement('div');b.className='gnav';document.body.insertBefore(b,document.body.firstChild)}

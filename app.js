@@ -133,3 +133,15 @@ var done=0;function go(e){if(done)return;done=1;if(e&&e.preventDefault)e.prevent
 v.addEventListener('click',go);v.addEventListener('keydown',function(e){if(e.key=='Enter'||e.key==' ')go(e)});v.addEventListener('play',function(){if(!done){done=1;v.controls=true;v.removeAttribute('role');v.removeAttribute('aria-label');v.style.cursor=''}})})})();
 /* 28.11: у каждого языкового блока — свой lang (правильные переносы hyphens:auto, озвучка экранного диктора) */
 document.querySelectorAll('[data-l]').forEach(function(e){var l=e.getAttribute('data-l');if(l&&!e.lang)e.lang=l});
+
+/* кнопка «пауза» для фонового ролика на главной (ролик 13 с, играет сам) */
+(function(){var v=document.querySelector('video.hero');if(!v||v.parentNode.classList.contains('hvw'))return;
+var T={ru:['Пауза','Смотреть'],he:['השהיה','הפעלה'],ar:['إيقاف مؤقت','تشغيل'],en:['Pause','Play'],am:['ለአፍታ አቁም','አጫውት']};
+var w=document.createElement('div');w.className='hvw';v.parentNode.insertBefore(w,v);w.appendChild(v);
+var b=document.createElement('button');b.type='button';b.className='hvp';w.appendChild(b);
+function L(){var c=document.body.className.match(/\b(ru|he|ar|en|am)\b/);return T[c?c[1]:(document.documentElement.lang||'he').slice(0,2)]||T.he}
+function draw(){var on=!v.paused&&!v.ended,t=L();b.innerHTML='<span aria-hidden="true">'+(on?'❚❚':'▶')+'</span> '+(on?t[0]:t[1]);b.setAttribute('aria-pressed',on?'false':'true')}
+b.addEventListener('click',function(){if(v.paused||v.ended){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()});
+['play','pause','ended','playing'].forEach(function(e){v.addEventListener(e,draw)});
+if(window.MutationObserver)new MutationObserver(draw).observe(document.body,{attributes:true,attributeFilter:['class']});
+draw()})();

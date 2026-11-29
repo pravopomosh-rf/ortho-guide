@@ -333,3 +333,6 @@ a.maplink+a.maplink{border-top:1px solid var(--line,#e6ded0)}
 .disc+a.maplink{margin-top:14px}
 a.maplink span{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:380px){a.card span{font-size:clamp(15px,4.6vw,19px);padding-inline:9px}}
+.hvw{position:relative}.hvw .hero.hv{margin-bottom:2px}
+.hvp{position:absolute;bottom:12px;inset-inline-end:12px;font:600 13px/1 system-ui,sans-serif;padding:8px 12px;border:0;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
+.hvp:hover{background:rgba(0,0,0,.75)}.hvp:focus-visible{outline:3px solid #fff;outline-offset:2px}
