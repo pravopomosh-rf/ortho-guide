@@ -95,11 +95,12 @@
 | 11 | Оставшаяся озвучка — файл-промт для Мануса | по мере новых тем |
 
 ## 4. Переделка роликов в стандарт «3D + 2D-инфографика» (Георгий 01.12: старый стиль IgKit отклонён)
-| Ролик | Состояние (01.12 16:40) |
+| Ролик | Состояние (01.12 17:50) |
 |---|---|
 | гангрена, плечевая, запястье | ✅ опубликованы |
-| amp, tib, fib, falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth | код+карточки ОДОБРЕНО → рендер по очереди intro/chain.sh (3D-очереди <тема>3d/q.sh), авто-публикация w/pubwatch.sh |
-| голеностоп (ankle) | 3D ankle3d (xtwist, xanat, xfrac, xfix) + AnkleV2 + карточки — на проверке ChatGPT; в chain.sh ждёт out/ANKLE_OK |
-| эноксапарин (enox) | надписи ОДОБРЕНО 01.12; озвучка E01–E10, E12 ×4 заново (старой нет) — AI Studio u3, u1/u2 квота до ≈10:40 02.12; потом enox_data.json, инфографика → ChatGPT |
-| дальше | tibplat, stage, turn, logroll, opday, cellv, postop …; stairs (озвучки нет), rehabv (второй чат), preop S3 |
+| amp, tib, fib, falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth | ОДОБРЕНО → рендер intro/chain.sh (amp: ru/he/ar готовы), авто-публикация w/pubwatch.sh |
+| ankle, tibplat, cellv, opday, stage, dfv | ОДОБРЕНО 01.12 (новые 3D ankle3d, tibplat3d, cell3d, opday3d, stage3d, dfv3d) → chain.sh … chain6.sh по очереди |
+| drain, dress | 3D ward3d (дренаж, вакуумная повязка, шов) — правки ChatGPT вносятся (голое колено, перчатки, ёмкость на кровати) |
+| enox | надписи ОДОБРЕНО; озвучка 23/51 (AI Studio, квота до ≈10:40 02.12) |
+| дальше | cpe, admv, anest, o2; истории «пациент» (turn, logroll, breath, pain, delir) — нужна мужская модель или «пациентка»; postop/rehabv/stairs — второй чат |
 Публикация каждого: bash w/pubgen.sh <out> <vb> → ?v= на странице → tools/mksitemap.py, mknav.py, launch.py → push main.
