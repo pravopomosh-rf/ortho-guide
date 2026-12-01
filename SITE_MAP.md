@@ -98,9 +98,10 @@
 | Ролик | Состояние (01.12 14:20) |
 |---|---|
 | гангрена, плечевая | ✅ опубликованы |
-| запястье (wrist) | рендер ×4 идёт (ru, he готовы) → публикация w/pubgen.sh wristv2 wrist |
+| запястье (wrist) | ✅ опубликовано 01.12 15:20 (a289bff) |
 | ампутация (amp) | код+карточки ОДОБРЕНО; 3D-клипы рендерятся (amp3d) → intro/chain.sh |
 | большеберцовая (tib), малоберцовая (fib) | код+карточки ОДОБРЕНО; 3D tib3d в очереди → chain.sh |
 | падения (falls), ходунки (walker) | код+карточки ОДОБРЕНО; 3D falls3d, walker3d в очереди → chain.sh |
-| дальше | thrhome (TH11), swell (E08), press, stairs, first, ward, rehabv (RH09), achil (AC09) |
+| дом после ТБС (thrhome), отёк (swell), пролежни (press), первые часы (first), отделение (ward) | код+карточки ОДОБРЕНО; 3D thr3d/swell3d/first3d в очереди → chain.sh |
+| дальше | stairs (озвучки нет в tts-data), rehabv (RH09), achil (AC09), pjv, arth, enox, osteo, comp ar, preop S3 |
 Публикация каждого: bash w/pubgen.sh <out> <vb> → ?v= на странице → tools/mksitemap.py, mknav.py, launch.py → push main.
