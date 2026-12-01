@@ -43,7 +43,7 @@
 | rotator-cuff | ×4 видео 3 | ✓ |
 | shoulder-fracture | ×4 видео 3 | ✓ |
 | diabetic-gangrene | ×4 видео 1 (стандарт «3D + 2D», 01.12) | ✓ |
-| humerus-fracture | ×4 видео 1 (новый 3D-стиль, 01.12) | ✓ |
+| humerus-fracture | ×4 видео 1 (стандарт «3D + 2D», 01.12, 27e9be3) | ✓ |
 | shoulder-path | ×4 видео 1 | ✓ |
 | shoulder-replacement | ×4 видео 3 | ✓ |
 | sitemap | ×4 без видео | ✓ |
