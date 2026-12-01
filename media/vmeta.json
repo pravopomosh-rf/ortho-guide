@@ -1535,6 +1535,64 @@
 }
 }
 },
+"humerus-fracture.html": {
+"ar": {
+"all": [
+{
+"d": "3:41",
+"f": "video/hum_ar.mp4",
+"s": 221
+}
+],
+"main": {
+"d": "3:41",
+"f": "video/hum_ar.mp4",
+"s": 221
+}
+},
+"en": {
+"all": [
+{
+"d": "3:07",
+"f": "video/hum_en.mp4",
+"s": 187
+}
+],
+"main": {
+"d": "3:07",
+"f": "video/hum_en.mp4",
+"s": 187
+}
+},
+"he": {
+"all": [
+{
+"d": "3:26",
+"f": "video/hum_he.mp4",
+"s": 206
+}
+],
+"main": {
+"d": "3:26",
+"f": "video/hum_he.mp4",
+"s": 206
+}
+},
+"ru": {
+"all": [
+{
+"d": "3:29",
+"f": "video/hum_ru.mp4",
+"s": 209
+}
+],
+"main": {
+"d": "3:29",
+"f": "video/hum_ru.mp4",
+"s": 209
+}
+}
+},
 "knee-arthroscopy.html": {
 "ar": {
 "all": [
