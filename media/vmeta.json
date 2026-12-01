@@ -893,6 +893,64 @@
 }
 }
 },
+"diabetic-gangrene.html": {
+"ar": {
+"all": [
+{
+"d": "5:15",
+"f": "video/gang_ar.mp4",
+"s": 315
+}
+],
+"main": {
+"d": "5:15",
+"f": "video/gang_ar.mp4",
+"s": 315
+}
+},
+"en": {
+"all": [
+{
+"d": "4:38",
+"f": "video/gang_en.mp4",
+"s": 278
+}
+],
+"main": {
+"d": "4:38",
+"f": "video/gang_en.mp4",
+"s": 278
+}
+},
+"he": {
+"all": [
+{
+"d": "4:28",
+"f": "video/gang_he.mp4",
+"s": 268
+}
+],
+"main": {
+"d": "4:28",
+"f": "video/gang_he.mp4",
+"s": 268
+}
+},
+"ru": {
+"all": [
+{
+"d": "4:34",
+"f": "video/gang_ru.mp4",
+"s": 274
+}
+],
+"main": {
+"d": "4:34",
+"f": "video/gang_ru.mp4",
+"s": 274
+}
+}
+},
 "drain.html": {
 "ar": {
 "all": [
