@@ -95,12 +95,13 @@
 | 11 | Оставшаяся озвучка — файл-промт для Мануса | по мере новых тем |
 
 ## 4. Переделка роликов в стандарт «3D + 2D-инфографика» (Георгий 01.12: старый стиль IgKit отклонён)
-| Ролик | Состояние (01.12 17:50) |
+| Ролик | Состояние (01.12 19:55) |
 |---|---|
-| гангрена, плечевая, запястье | ✅ опубликованы |
-| amp, tib, fib, falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth | ОДОБРЕНО → рендер intro/chain.sh (amp: ru/he/ar готовы), авто-публикация w/pubwatch.sh |
-| ankle, tibplat, cellv, opday, stage, dfv | ОДОБРЕНО 01.12 (новые 3D ankle3d, tibplat3d, cell3d, opday3d, stage3d, dfv3d) → chain.sh … chain6.sh по очереди |
-| drain, dress | 3D ward3d (дренаж, вакуумная повязка, шов) — правки ChatGPT вносятся (голое колено, перчатки, ёмкость на кровати) |
+| гангрена, плечевая, запястье, ампутация | ✅ опубликованы |
+| tib | ru готов, he упал на клипе kalarmleg → повтор с CONC=1 в chain13.sh |
+| fib, falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth, ankle | ОДОБРЕНО → рендер intro/chain.sh (fib: ru готов), авто-публикация w/pubwatch.sh |
+| tibplat, cellv, opday, stage, dfv, drain+dress, admv+cpe, wait, piv | ОДОБРЕНО → chain2.sh … chain10.sh |
+| spinimp+fusion, kyphoplasty, dura, acdf, spinelong | ОДОБРЕНО 01.12 (3D spine3d: поясница, шея C5–C6, длинная фиксация до таза) → chain11 … chain15.sh |
 | enox | надписи ОДОБРЕНО; озвучка 23/51 (AI Studio, квота до ≈10:40 02.12) |
-| дальше | cpe, admv, anest, o2; истории «пациент» (turn, logroll, breath, pain, delir) — нужна мужская модель или «пациентка»; postop/rehabv/stairs — второй чат |
+| дальше | anest (нет озвучки; 3D готово), o2; истории «пациент» (turn, logroll, breath, pain, delir) — нужна мужская модель или «пациентка»; postop/rehabv/stairs — второй чат |
 Публикация каждого: bash w/pubgen.sh <out> <vb> → ?v= на странице → tools/mksitemap.py, mknav.py, launch.py → push main.
