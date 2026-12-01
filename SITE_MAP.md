@@ -95,13 +95,11 @@
 | 11 | Оставшаяся озвучка — файл-промт для Мануса | по мере новых тем |
 
 ## 4. Переделка роликов в стандарт «3D + 2D-инфографика» (Георгий 01.12: старый стиль IgKit отклонён)
-| Ролик | Состояние (01.12 14:20) |
+| Ролик | Состояние (01.12 16:40) |
 |---|---|
-| гангрена, плечевая | ✅ опубликованы |
-| запястье (wrist) | ✅ опубликовано 01.12 15:20 (a289bff) |
-| ампутация (amp) | код+карточки ОДОБРЕНО; 3D-клипы рендерятся (amp3d) → intro/chain.sh |
-| большеберцовая (tib), малоберцовая (fib) | код+карточки ОДОБРЕНО; 3D tib3d в очереди → chain.sh |
-| падения (falls), ходунки (walker) | код+карточки ОДОБРЕНО; 3D falls3d, walker3d в очереди → chain.sh |
-| дом после ТБС (thrhome), отёк (swell), пролежни (press), первые часы (first), отделение (ward) | код+карточки ОДОБРЕНО; 3D thr3d/swell3d/first3d в очереди → chain.sh |
-| дальше | stairs (озвучки нет в tts-data), rehabv (RH09), achil (AC09), pjv, arth, enox, osteo, comp ar, preop S3 |
+| гангрена, плечевая, запястье | ✅ опубликованы |
+| amp, tib, fib, falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth | код+карточки ОДОБРЕНО → рендер по очереди intro/chain.sh (3D-очереди <тема>3d/q.sh), авто-публикация w/pubwatch.sh |
+| голеностоп (ankle) | 3D ankle3d (xtwist, xanat, xfrac, xfix) + AnkleV2 + карточки — на проверке ChatGPT; в chain.sh ждёт out/ANKLE_OK |
+| эноксапарин (enox) | надписи ОДОБРЕНО 01.12; озвучка E01–E10, E12 ×4 заново (старой нет) — AI Studio u3, u1/u2 квота до ≈10:40 02.12; потом enox_data.json, инфографика → ChatGPT |
+| дальше | tibplat, stage, turn, logroll, opday, cellv, postop …; stairs (озвучки нет), rehabv (второй чат), preop S3 |
 Публикация каждого: bash w/pubgen.sh <out> <vb> → ?v= на странице → tools/mksitemap.py, mknav.py, launch.py → push main.
