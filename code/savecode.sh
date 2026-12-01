@@ -5,7 +5,7 @@
 set -e
 TAG=${1:-auto}; TS=$(TZ=Asia/Jerusalem date +%d%m%H%M)
 R=${TTSREPO:-/home/claude/ttsrepo}; cd /home/claude
-DIRS=$(ls -d intro st amp3d fib3d hum3d gang3d wrist3d tib3d falls3d walker3d thr3d swell3d first3d achil3d enox3d arth3d ankle3d tibplat3d cell3d opday3d stage3d dfv3d ward3d waitk3d anest3d spine3d kit* night/lam/r/src 2>/dev/null || true)
+DIRS=$(ls -d intro st amp3d fib3d hum3d gang3d wrist3d tib3d falls3d walker3d thr3d swell3d first3d achil3d enox3d arth3d ankle3d tibplat3d cell3d opday3d stage3d dfv3d ward3d waitk3d anest3d spine3d w kit* night/lam/r/src 2>/dev/null || true)
 [ -z "$DIRS" ] && { echo "нечего сохранять"; exit 0; }
 F=code/patch/code_${TAG}_${TS}.tgz
 tar czf "$R/$F" --exclude=node_modules --exclude=out --exclude='*.mp4' --exclude='*.wav' --exclude='frames*' --exclude='fr_*' --exclude='sh_*.jpg' --exclude='kate.glb' --exclude='.cache' --warning=no-file-changed $DIRS || [ $? -eq 1 ]
