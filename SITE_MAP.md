@@ -51,7 +51,7 @@
 | spine-path | ×4 видео 1 | ✓ |
 | swelling | ×4 видео 1 | ✓ |
 | thr-anterior | ×4 видео 4 | ✓ |
-| thr-home | ×4 видео 1 | ✓ |
+| thr-home | ×4 видео 1 (3D+2D, 02.12 a561028) | ✓ |
 | thr | ×4 видео 7 | ✓ |
 | tkr | ×4 видео 5 | ✓ |
 | walker | ×4 видео 1 | ✓ |
@@ -99,7 +99,7 @@
 |---|---|
 | гангрена, плечевая, запястье, ампутация, малоберцовая | ✅ опубликованы (fib перевыкладывается с подписями костей) |
 | tib, fib | подписи со стрелками + подсветка названной кости (BoneLab.tsx, просьба Георгия 01.12) — ОДОБРЕНО; рендер в chain1b.sh после falls |
-| falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth, ankle | ОДОБРЕНО → рендер chain1b.sh (falls: ru готов) |
+| falls, walker, thrhome, swell, press, first, ward, achil, pjv, comp, osteo, arth, ankle | ОДОБРЕНО; опубликованы 02.12: walker 8e7343b, falls de438c0, tib 6f27805 (ходунки исправлены), thrhome a561028; остальные — очередь chain1b.sh (3D-сцены исправлены по QA 02.12) |
 | tibplat, cellv, opday, stage, dfv, drain+dress, admv+cpe, wait, piv | ОДОБРЕНО → chain2 … chain10 |
 | spinimp+fusion, kyphoplasty, dura, acdf, spinelong | ОДОБРЕНО → chain11 … chain15 (3D spine3d готово) |
 | shrepl (эндопротез плеча), shoulder (перелом верхней части плечевой) | ОДОБРЕНО 01.12 → chain16, chain17 (3D shrepl3d в очереди) |
