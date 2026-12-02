@@ -3333,57 +3333,57 @@
 "ar": {
 "all": [
 {
-"d": "6:39",
+"d": "6:04",
 "f": "video/thrhome_ar.mp4",
-"s": 399
+"s": 364
 }
 ],
 "main": {
-"d": "6:39",
+"d": "6:04",
 "f": "video/thrhome_ar.mp4",
-"s": 399
+"s": 364
 }
 },
 "en": {
 "all": [
 {
-"d": "4:59",
+"d": "5:00",
 "f": "video/thrhome_en.mp4",
-"s": 299
+"s": 300
 }
 ],
 "main": {
-"d": "4:59",
+"d": "5:00",
 "f": "video/thrhome_en.mp4",
-"s": 299
+"s": 300
 }
 },
 "he": {
 "all": [
 {
-"d": "5:18",
+"d": "5:13",
 "f": "video/thrhome_he.mp4",
-"s": 318
+"s": 313
 }
 ],
 "main": {
-"d": "5:18",
+"d": "5:13",
 "f": "video/thrhome_he.mp4",
-"s": 318
+"s": 313
 }
 },
 "ru": {
 "all": [
 {
-"d": "5:47",
+"d": "5:01",
 "f": "video/thrhome_ru.mp4",
-"s": 347
+"s": 301
 }
 ],
 "main": {
-"d": "5:47",
+"d": "5:01",
 "f": "video/thrhome_ru.mp4",
-"s": 347
+"s": 301
 }
 }
 },
