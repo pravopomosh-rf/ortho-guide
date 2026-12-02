@@ -11,4 +11,4 @@ F=code/patch/code_${TAG}_${TS}.tgz
 tar czf "$R/$F" --exclude=node_modules --exclude=out --exclude='*.mp4' --exclude='*.wav' --exclude='frames*' --exclude='fr_*' --exclude='sh_*.jpg' --exclude=kate.glb --exclude=poselab/shots --exclude=poselab/Michelle.glb --exclude=poselab/hum --exclude=poselab/wr --exclude='.cache' --exclude='w/zan' --exclude='w/aud' --exclude='w/aud2' --exclude='*.opus' --exclude='*.webm' --exclude='*.mp3' --warning=no-file-changed $DIRS || [ $? -eq 1 ]
 SZ=$(stat -c%s "$R/$F"); echo "архив $F $((SZ/1024)) КБ"
 [ $SZ -gt 45000000 ] && echo "ВНИМАНИЕ: >45 МБ — проверить, что попало в архив"
-cd "$R" && git sparse-checkout add "/$F" 2>/dev/null; git add --sparse "$F" && git commit -qm "Код роликов: $TAG ($TS)" && git push -q origin HEAD:tts-data && echo "СОХРАНЕНО в tts-data: $F"
+cd "$R" && git sparse-checkout add "/$F" 2>/dev/null; git add --sparse "$F" && git commit -qm "Код роликов: $TAG ($TS)" && { git push -q origin HEAD:tts-data || { git pull -q --rebase origin tts-data && git push -q origin HEAD:tts-data; }; } && echo "СОХРАНЕНО в tts-data: $F"
