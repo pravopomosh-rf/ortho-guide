@@ -109,7 +109,16 @@ with sync_playwright() as p:
         else:
             inputs += ['-f', 'lavfi', '-t', f'{D}', '-i', f'color=c=0xfbf6ee:s={W}x{H}:r={FPS}']
             filt.append('[0:v]null[bg]')
-        last = 'bg'; idx = 1
+        idx = 1
+        if sc.get('photo2'):
+            n2 = int(D * FPS)
+            inputs += ['-loop', '1', '-t', f'{D}', '-i', sc['photo2']]
+            filt.append(f"[1:v]scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},zoompan=z='1.0+0.05*on/({n2})':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={W}x{H}:fps={FPS}[p2]")
+            t2 = sc.get('p2at', 0.6) * D
+            filt.append(f"[bg][p2]overlay=0:0:enable='gte(t,{t2:.2f})'[bgx]")
+            last = 'bgx'; idx = 2
+        else:
+            last = 'bg'
         for k, (fn, a, e) in enumerate(cards):
             inputs += ['-loop', '1', '-t', f'{D}', '-i', fn]
             filt.append(f"[{last}][{idx}:v]overlay=0:0:enable='between(t,{a:.2f},{e:.2f})'[c{k}]"); last = f'c{k}'; idx += 1

@@ -1,6 +1,6 @@
 import json,os,sys
 cards=json.load(open('/tmp/claude-0/w/photo/pjv_cards.json'))
-txt=json.load(open('/tmp/claude-0/w/photo/pjv_txt.json'))
+txt=json.load(open('/tmp/claude-0/w/photo/pjv_txt.json')); txt.update(json.load(open('/tmp/claude-0/w/photo/pjv_PJ04_v2.json')))
 L=sys.argv[2] if len(sys.argv)>2 else 'ru'
 c=lambda k: cards[k][L]
 D='/tmp/claude-0/w/photo/pjv'
@@ -14,7 +14,7 @@ sc=[
  dict(id='PJ02',photo=P('P2'),title=c('t2'),bullets=[c('j_p1'),c('j_p2'),c('j_p3'),c('j_p4')],zoom='out'),
  dict(id='PJ03',photo=P('P3'),title=c('t3'),bullets=[c('j_b1'),c('j_b2')],cardpos='top'),
  dict(id='PJ04',photo=P('P4'),title=c('t4'),bullets=[c('j_n1'),c('j_n2'),c('j_n3'),c('j_n4')]),
- dict(id='PJ05',photo=P('P5','P2'),title=c('t5'),bullets=[c('j_f1'),c('j_f2'),c('j_f3')],zoom='out'),
+ dict(id='PJ05',photo=P('P5','P4'),title=c('t5'),bullets=[c('j_f1'),c('j_f2'),c('j_f3')],zoom='out'),
  dict(id='PJ06',photo=P('P6','P1'),title=c('t6'),bullets=[c('j_g1'),'!'+c('j_g2')]),
  dict(id='PJ07',photo=P('P7'),title=c('t7'),bullets=[c('j_c1'),c('j_c2')],cardpos='top'),
  dict(id='PJ08',photo=P('P8'),title=c('t8'),bullets=[c('j_l1'),c('j_l2'),c('j_l3')],cardpos='top'),
