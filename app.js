@@ -168,3 +168,18 @@ function fromHash(){var m=location.hash.match(/^#([A-Za-z0-9_-]+)$/);if(m)reveal
 document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href*="#"]');if(!a)return;var k=a.getAttribute('href').split('#')[1];if(k&&k.indexOf('=')<0)reveal(k)},true);
 window.addEventListener('hashchange',fromHash);fromHash();
 window.addEventListener('beforeprint',function(){for(var i=0;i<S.length;i++)if(S[i].classList.contains('sacc'))set(S[i],true)})})();
+
+/* Длинные страницы без этапов (подготовка, после операции и др.): разделы свёрнуты, если их 8 и больше (04.12.2026). Всегда открыты: видео, «Главное», разделы «когда срочно/сообщить» и всё, где есть номер 101. */
+(function(){if(document.querySelector('main .stage'))return;var B=document.querySelectorAll('main>div[data-l]'),U=/срочно|когда (сообщить|обращаться|сказать|звонить)|сразу (сообщите|скажите)|urgent|emergency|when to |right away|immediately|מתי |דחוף|מייד|متى|فور|عاجل|طوارئ/i,any=false;
+function h2of(e){for(var c=e.firstElementChild;c;c=c.nextElementSibling)if(c.tagName=='H2')return c;return null}
+function set(e,on){e.classList[on?'add':'remove']('op');var h=h2of(e);if(h)h.setAttribute('aria-expanded',on?'true':'false')}
+for(var b=0;b<B.length;b++){var S=[],k=B[b].children;for(var i=0;i<k.length;i++)if(k[i].tagName=='SECTION'&&k[i].id&&h2of(k[i]))S.push(k[i]);if(S.length<8)continue;
+for(var j=0;j<S.length;j++){(function(e){var h=h2of(e);var src=/источник|sources|מקורות|مصادر|المصادر/i.test(h.textContent);if(/(^| )(vfirst|key|warn|seeprep)( |$)/.test(e.className)||U.test(h.textContent)||(!src&&(/(^|[^0-9.\/])101([^0-9]|$)/.test(e.textContent)||e.querySelector('a[href^="tel:"]'))))return;any=true;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
+function tg(){set(e,!e.classList.contains('op'))}
+h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key=='Enter'||v.key==' '){v.preventDefault();tg()}})})(S[j])}}
+if(!any)return;
+function reveal(id){var t=id&&document.getElementById(id);if(!t)return;var p=t.closest('section.sacc');if(p&&!p.classList.contains('op')){set(p,true);setTimeout(function(){t.scrollIntoView({block:'start'})},30)}}
+function fromHash(){var m=location.hash.match(/^#([A-Za-z0-9_-]+)$/);if(m)reveal(m[1])}
+document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href*="#"]');if(!a)return;var q=a.getAttribute('href').split('#')[1];if(q&&q.indexOf('=')<0)reveal(q)},true);
+window.addEventListener('hashchange',fromHash);fromHash();
+window.addEventListener('beforeprint',function(){var s=document.querySelectorAll('section.sacc');for(var i=0;i<s.length;i++)set(s[i],true)})})();
