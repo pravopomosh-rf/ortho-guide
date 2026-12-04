@@ -155,3 +155,16 @@ h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key
 function fromHash(){var m=location.hash.match(/^#(r_[a-z0-9]+)_(ru|he|ar|en|am)/);if(!m)return;set(m[1],true,true);var e=document.getElementById(m[0].slice(1));if(e)setTimeout(function(){e.scrollIntoView({block:'start'})},30)}
 document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href^="#r_"]');if(!a)return;var m=a.getAttribute('href').match(/^#(r_[a-z0-9]+)_/);if(m)set(m[1],true,true)},true);
 window.addEventListener('hashchange',fromHash);fromHash()})();
+
+/* Страницы операций: подразделы внутри этапов свёрнуты, открываются по нажатию (04.12.2026). «Когда срочно обращаться» всегда открыт. */
+(function(){var S=document.querySelectorAll('main .stage>section[id]');if(S.length<3)return;
+function h2of(e){for(var c=e.firstElementChild;c;c=c.nextElementSibling)if(c.tagName=='H2')return c;return null}
+function set(e,on){e.classList[on?'add':'remove']('op');var h=h2of(e);if(h)h.setAttribute('aria-expanded',on?'true':'false')}
+for(var i=0;i<S.length;i++){(function(e){var h=h2of(e);if(!h||/^urg_/.test(e.id))return;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
+function tg(){set(e,!e.classList.contains('op'))}
+h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key=='Enter'||v.key==' '){v.preventDefault();tg()}})})(S[i])}
+function reveal(id){var t=id&&document.getElementById(id);if(!t)return;var p=t.closest('section.sacc');if(p&&!p.classList.contains('op')){set(p,true);setTimeout(function(){t.scrollIntoView({block:'start'})},30)}}
+function fromHash(){var m=location.hash.match(/^#([A-Za-z0-9_-]+)$/);if(m)reveal(m[1])}
+document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href*="#"]');if(!a)return;var k=a.getAttribute('href').split('#')[1];if(k&&k.indexOf('=')<0)reveal(k)},true);
+window.addEventListener('hashchange',fromHash);fromHash();
+window.addEventListener('beforeprint',function(){for(var i=0;i<S.length;i++)if(S[i].classList.contains('sacc'))set(S[i],true)})})();
