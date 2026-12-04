@@ -336,3 +336,13 @@ a.maplink span{text-decoration:underline;text-underline-offset:3px}
 .hvw{position:relative}.hvw .hero.hv{margin-bottom:2px}
 .hvp{position:absolute;bottom:12px;inset-inline-end:12px;font:600 13px/1 system-ui,sans-serif;padding:8px 12px;border:0;border-radius:999px;background:rgba(0,0,0,.55);color:#fff;cursor:pointer}
 .hvp:hover{background:rgba(0,0,0,.75)}.hvp:focus-visible{outline:3px solid #fff;outline-offset:2px}
+/* Главная: свёрнутые разделы (04.12.2026) */
+.reg.acc{margin-top:14px;background:#fff;border-radius:20px;box-shadow:var(--shadow);padding:6px 14px}
+.reg.acc>.regh{margin:0;padding:10px 0;cursor:pointer;min-height:56px;-webkit-tap-highlight-color:transparent}
+.reg.acc>.regh::after{content:"";flex:none;margin-inline-start:auto;width:12px;height:12px;border-inline-end:3px solid currentColor;border-bottom:3px solid currentColor;transform:rotate(45deg);transition:transform .2s;opacity:.55;margin-inline-end:6px}
+.reg.acc.op>.regh::after{transform:rotate(-135deg)}
+.reg.acc>.regh .regn{flex:none;font-size:15px;font-weight:600;opacity:.6;margin-inline-start:4px}
+.reg.acc:not(.op)>:not(.regh){display:none!important}
+.reg.acc.op{padding-bottom:14px}
+.reg.acc.op>.regh{margin-bottom:10px}
+.reg.acc>.regh:focus-visible{outline:3px solid #1d7a6d;outline-offset:4px;border-radius:12px}

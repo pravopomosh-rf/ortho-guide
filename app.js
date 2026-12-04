@@ -145,3 +145,13 @@ b.addEventListener('click',function(){if(v.paused||v.ended){var p=v.play();if(p&
 ['play','pause','ended','playing'].forEach(function(e){v.addEventListener(e,draw)});
 if(window.MutationObserver)new MutationObserver(draw).observe(document.body,{attributes:true,attributeFilter:['class']});
 draw()})();
+/* Главная: разделы свёрнуты, открываются по нажатию (04.12.2026) — чтобы пожилому человеку не листать 13 экранов */
+(function(){var R=document.querySelectorAll('main section.reg[id^="r_"]');if(R.length<4)return;
+function key(e){return e.id.replace(/_(ru|he|ar|en|am)$/,'')}
+function set(k,on,only){for(var i=0;i<R.length;i++){var e=R[i],m=key(e)==k;if(m)e.classList[on?'add':'remove']('op');else if(only)e.classList.remove('op');var h=e.querySelector('.regh');if(h)h.setAttribute('aria-expanded',e.classList.contains('op')?'true':'false')}}
+for(var i=0;i<R.length;i++){(function(e){e.classList.add('acc');var h=e.querySelector('.regh');if(!h)return;var n=e.querySelectorAll('a.pc').length;if(n){var c=document.createElement('span');c.className='regn';c.textContent=n;h.appendChild(c)}h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
+function tg(){set(key(e),!e.classList.contains('op'),false)}
+h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key=='Enter'||v.key==' '){v.preventDefault();tg()}})})(R[i])}
+function fromHash(){var m=location.hash.match(/^#(r_[a-z0-9]+)_(ru|he|ar|en|am)/);if(!m)return;set(m[1],true,true);var e=document.getElementById(m[0].slice(1));if(e)setTimeout(function(){e.scrollIntoView({block:'start'})},30)}
+document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href^="#r_"]');if(!a)return;var m=a.getAttribute('href').match(/^#(r_[a-z0-9]+)_/);if(m)set(m[1],true,true)},true);
+window.addEventListener('hashchange',fromHash);fromHash()})();
