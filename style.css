@@ -357,3 +357,21 @@ section.sacc.op>h2::after{transform:translateY(-30%) rotate(225deg)}
 section.sacc:not(.op)>:not(h2){display:none!important}
 section.sacc.op{padding-bottom:14px}
 section.sacc>h2:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+
+/* Обложка видео с кнопкой (04.12.2026) */
+.vfw{display:block;position:relative;margin:8px auto;border-radius:14px;overflow:hidden;background:#0e3b36;contain:layout paint}
+.vfw.v9{width:min(100%,calc(78vh*9/16))}
+@supports (height:1svh){.vfw.v9{width:min(100%,calc(78svh*9/16))}}
+.vfw.v16{width:100%}
+.vfw:not(.on)>video{display:none!important}
+.vfw.on{background:#000}
+.vfw.on>video.vid{display:block;width:100%;height:100%;margin:0;border-radius:0}
+.vfb{position:absolute;inset:0;display:block;width:100%;height:100%;padding:0;margin:0;border:0;background:none;cursor:pointer;font:inherit;color:#fff;-webkit-tap-highlight-color:transparent;touch-action:pan-y}
+.vfb>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.vfb::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.18)}
+.vfp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;display:flex;flex-direction:column;align-items:center;gap:12px;width:max-content;max-width:90%}
+.vfp>i{width:84px;height:84px;border-radius:50%;background:#fff;box-shadow:0 6px 22px rgba(0,0,0,.4);position:relative;display:block}
+.vfp>i::after{content:"";position:absolute;left:33px;top:24px;border-style:solid;border-width:18px 0 18px 28px;border-color:transparent transparent transparent #1f7a70}
+.vfp>b{font-size:20px;font-weight:700;line-height:1.2;padding:8px 16px;border-radius:999px;background:#1f7a70;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.vfb:focus-visible{outline:4px solid #ffd27a;outline-offset:-4px}
+@media print{.vfw{display:none!important}}

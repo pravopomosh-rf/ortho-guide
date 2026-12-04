@@ -183,3 +183,16 @@ function fromHash(){var m=location.hash.match(/^#([A-Za-z0-9_-]+)$/);if(m)reveal
 document.addEventListener('click',function(v){var a=v.target.closest&&v.target.closest('a[href*="#"]');if(!a)return;var q=a.getAttribute('href').split('#')[1];if(q&&q.indexOf('=')<0)reveal(q)},true);
 window.addEventListener('hashchange',fromHash);fromHash();
 window.addEventListener('beforeprint',function(){var s=document.querySelectorAll('section.sacc');for(var i=0;i<s.length;i++)set(s[i],true)})})();
+
+/* Видео: до нажатия на странице стоит лёгкая обложка с большой кнопкой «Смотреть видео», сам плеер появляется только после нажатия (04.12.2026). Так видно, где видео, и прокрутка не дёргается. */
+(function(){var LB={ru:'Смотреть видео',he:'צפייה בסרטון',ar:'مشاهدة الفيديو',en:'Watch the video',am:'ቪዲዮ ይመልከቱ'};
+var V=document.querySelectorAll('video.vid[poster]');for(var i=0;i<V.length;i++){(function(v){if(v.classList.contains('hero')||v.parentNode.classList.contains('vfw'))return;
+var d=v.closest('[data-l]'),l=d?d.getAttribute('data-l'):'he',w=document.createElement('div'),b=document.createElement('button'),im=document.createElement('img'),p=document.createElement('span');
+w.className='vfw '+(v.classList.contains('v16')?'v16':'v9');w.style.aspectRatio=v.style.aspectRatio||((v.getAttribute('width')||9)+'/'+(v.getAttribute('height')||16));
+b.type='button';b.className='vfb';b.setAttribute('aria-label',LB[l]||LB.he);
+im.alt='';im.loading='lazy';im.decoding='async';im.width=v.getAttribute('width')||1080;im.height=v.getAttribute('height')||1920;im.src=v.getAttribute('poster');
+p.className='vfp';p.innerHTML='<i aria-hidden="true"></i><b></b>';p.lastChild.textContent=LB[l]||LB.he;
+b.appendChild(im);b.appendChild(p);v.parentNode.insertBefore(w,v);w.appendChild(b);w.appendChild(v);v.preload='none';
+var on=0;function show(){if(on)return;on=1;w.classList.add('on');if(b.parentNode)w.removeChild(b);v.controls=true;v.removeAttribute('role');v.removeAttribute('aria-label');v.removeAttribute('tabindex');v.style.cursor=''}
+b.addEventListener('click',function(){show();v.preload='auto';var q=v.play();if(q&&q.catch)q.catch(function(){});try{v.focus({preventScroll:true})}catch(e){}});
+v.addEventListener('play',show)})(V[i])}})();
