@@ -160,7 +160,8 @@ window.addEventListener('hashchange',fromHash);fromHash()})();
 (function(){var S=document.querySelectorAll('main .stage>section[id]');if(S.length<3)return;
 function h2of(e){for(var c=e.firstElementChild;c;c=c.nextElementSibling)if(c.tagName=='H2')return c;return null}
 function set(e,on){e.classList[on?'add':'remove']('op');var h=h2of(e);if(h)h.setAttribute('aria-expanded',on?'true':'false')}
-for(var i=0;i<S.length;i++){(function(e){var h=h2of(e);if(!h||/^urg_/.test(e.id))return;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
+var U=/срочно|когда (сообщить|обращаться|сказать|звонить)|сразу (сообщите|скажите)|urgent|emergency|when to |right away|immediately|מתי |דחוף|מייד|متى|فور|عاجل|طوارئ/i;
+for(var i=0;i<S.length;i++){(function(e){var h=h2of(e);if(!h||/^urg_/.test(e.id)||/(^| )(warn|key)( |$)/.test(e.className)||U.test(h.textContent)||(!/источник|sources|מקורות|مصادر/i.test(h.textContent)&&/(^|[^0-9.\/])101([^0-9]|$)/.test(e.textContent)))return;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
 function tg(){set(e,!e.classList.contains('op'))}
 h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key=='Enter'||v.key==' '){v.preventDefault();tg()}})})(S[i])}
 function reveal(id){var t=id&&document.getElementById(id);if(!t)return;var p=t.closest('section.sacc');if(p&&!p.classList.contains('op')){set(p,true);setTimeout(function(){t.scrollIntoView({block:'start'})},30)}}
