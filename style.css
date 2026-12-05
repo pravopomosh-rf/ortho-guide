@@ -199,7 +199,7 @@ a.maplink svg{width:20px;height:20px}
 @media (prefers-reduced-motion:reduce){.welcome .hi,a.qa,.note,a.qa.urgent .qi{animation:none}.welcome .hi{color:var(--teal-d);background:none}}
 
 /* ===== 08.11 аудит: без JS показываем иврит; заглушки видео скрыты; кнопка 101 ===== */
-html:not(.js) [data-l=he]{display:block}
+html:not(.js) [data-l]{display:block}html:not(.js) [data-l=ar],html:not(.js) [data-l=he]{direction:rtl}
 section.vdev{display:none}
 a.tel{color:var(--red);font-weight:700;white-space:nowrap}
 a.callbtn{display:flex;align-items:center;justify-content:center;gap:10px;margin:14px 0 4px;min-height:56px;border-radius:16px;background:var(--red);color:#fff;font-weight:700;font-size:20px;text-decoration:none;box-shadow:0 6px 16px rgba(179,38,30,.25)}
@@ -400,3 +400,11 @@ section.sacc>h2:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .micnote{margin:8px 0;padding:12px 14px;border-radius:12px;background:var(--dawn-l);border:1px solid #f4d9b4;font-size:16px;line-height:1.45;color:var(--ink)}
 .micnote button{margin-top:8px;margin-inline-end:8px;font:inherit;font-weight:600;padding:8px 16px;border-radius:10px;border:1px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
 .micnote button.no{background:#fff;color:var(--teal-d)}
+
+/* полоса «Срочно» (05.12.2026) */
+.sosbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 14px;padding:10px 12px;border-radius:14px;background:var(--red-l);border:1.5px solid #f1b8b2}
+.sosbar a{font-weight:700;text-decoration:none;border-radius:10px;padding:10px 14px;font-size:17px;line-height:1.25}
+.sosbar .call{background:var(--red);color:#fff}
+.sosbar .go{color:var(--red);text-decoration:underline;text-underline-offset:3px;padding-inline:4px;flex:1;min-width:180px}
+.tel101{display:inline-block;background:var(--red);color:#fff;font-weight:700;padding:10px 18px;border-radius:10px;text-decoration:none}
+.clrbtn{font:inherit;font-weight:600;margin-top:6px;padding:8px 14px;border-radius:10px;border:1px solid var(--teal);background:#fff;color:var(--teal-d);cursor:pointer}

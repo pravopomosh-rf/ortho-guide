@@ -160,8 +160,8 @@ window.addEventListener('hashchange',fromHash);fromHash()})();
 (function(){var S=document.querySelectorAll('main .stage>section[id]');if(S.length<3)return;
 function h2of(e){for(var c=e.firstElementChild;c;c=c.nextElementSibling)if(c.tagName=='H2')return c;return null}
 function set(e,on){e.classList[on?'add':'remove']('op');var h=h2of(e);if(h)h.setAttribute('aria-expanded',on?'true':'false')}
-var U=/срочно|когда (сообщить|обращаться|сказать|звонить)|сразу (сообщите|скажите)|urgent|emergency|when to |right away|immediately|מתי |דחוף|מייד|متى|فور|عاجل|طوارئ/i;
-for(var i=0;i<S.length;i++){(function(e){var h=h2of(e);if(!h||/^urg_/.test(e.id)||/(^| )(warn|key)( |$)/.test(e.className)||U.test(h.textContent)||(!/источник|sources|מקורות|مصادر/i.test(h.textContent)&&/(^|[^0-9.\/])101([^0-9]|$)/.test(e.textContent)))return;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
+var U=/срочно|когда (сообщить|обращаться|сказать|звонить)|сразу (сообщите|скажите)|urgent|emergency|when to |right away|immediately|מתי |דחוף|דחיפות|מיון|מייד|متى|فور|عاجل|طوارئ/i;
+for(var i=0;i<S.length;i++){(function(e){var h=h2of(e);if(!h||/^(urg|u101|uer|uday)_/.test(e.id)||/(^| )(warn|key)( |$)/.test(e.className)||U.test(h.textContent)||(!/источник|sources|מקורות|مصادر/i.test(h.textContent)&&/(^|[^0-9.\/])101([^0-9]|$)/.test(e.textContent)))return;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
 function tg(){set(e,!e.classList.contains('op'))}
 h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key=='Enter'||v.key==' '){v.preventDefault();tg()}})})(S[i])}
 function reveal(id){var t=id&&document.getElementById(id);if(!t)return;var p=t.closest('section.sacc');if(p&&!p.classList.contains('op')){set(p,true);setTimeout(function(){t.scrollIntoView({block:'start'})},30)}}
@@ -171,11 +171,11 @@ window.addEventListener('hashchange',fromHash);fromHash();
 window.addEventListener('beforeprint',function(){for(var i=0;i<S.length;i++)if(S[i].classList.contains('sacc'))set(S[i],true)})})();
 
 /* Длинные страницы без этапов (подготовка, после операции и др.): разделы свёрнуты, если их 8 и больше (04.12.2026). Всегда открыты: видео, «Главное», разделы «когда срочно/сообщить» и всё, где есть номер 101. */
-(function(){if(document.querySelector('main .stage'))return;var B=document.querySelectorAll('main>div[data-l]'),U=/срочно|когда (сообщить|обращаться|сказать|звонить)|сразу (сообщите|скажите)|urgent|emergency|when to |right away|immediately|מתי |דחוף|מייד|متى|فور|عاجل|طوارئ/i,any=false;
+(function(){if(document.querySelector('main .stage'))return;var B=document.querySelectorAll('main>div[data-l]'),U=/срочно|когда (сообщить|обращаться|сказать|звонить)|сразу (сообщите|скажите)|urgent|emergency|when to |right away|immediately|מתי |דחוף|דחיפות|מיון|מייד|متى|فور|عاجل|طوارئ/i,any=false;
 function h2of(e){for(var c=e.firstElementChild;c;c=c.nextElementSibling)if(c.tagName=='H2')return c;return null}
 function set(e,on){e.classList[on?'add':'remove']('op');var h=h2of(e);if(h)h.setAttribute('aria-expanded',on?'true':'false')}
 for(var b=0;b<B.length;b++){var S=[],k=B[b].children;for(var i=0;i<k.length;i++)if(k[i].tagName=='SECTION'&&k[i].id&&h2of(k[i]))S.push(k[i]);if(S.length<8)continue;
-for(var j=0;j<S.length;j++){(function(e){var h=h2of(e);var src=/источник|sources|מקורות|مصادر|المصادر/i.test(h.textContent);if(/(^| )(vfirst|key|warn|seeprep)( |$)/.test(e.className)||U.test(h.textContent)||(!src&&(/(^|[^0-9.\/])101([^0-9]|$)/.test(e.textContent)||e.querySelector('a[href^="tel:"]'))))return;any=true;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
+for(var j=0;j<S.length;j++){(function(e){var h=h2of(e);var src=/источник|sources|מקורות|مصادر|المصادر/i.test(h.textContent);if(/^(urg|u101|uer|uday)_/.test(e.id)||/(^| )(vfirst|key|warn|seeprep)( |$)/.test(e.className)||U.test(h.textContent)||(!src&&(/(^|[^0-9.\/])101([^0-9]|$)/.test(e.textContent)||e.querySelector('a[href^="tel:"]'))))return;any=true;e.classList.add('sacc');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
 function tg(){set(e,!e.classList.contains('op'))}
 h.addEventListener('click',tg);h.addEventListener('keydown',function(v){if(v.key=='Enter'||v.key==' '){v.preventDefault();tg()}})})(S[j])}}
 if(!any)return;
@@ -205,3 +205,11 @@ e.preventDefault();e.stopImmediatePropagation();var c=document.body.className.ma
 var n=document.createElement('div');n.className='micnote';n.setAttribute('role','note');n.textContent=t[0];n.appendChild(document.createElement('br'));
 var y=document.createElement('button');y.type='button';y.textContent=t[1];var x=document.createElement('button');x.type='button';x.className='no';x.textContent=t[2];n.appendChild(y);n.appendChild(x);host.insertAdjacentElement('afterend',n);y.focus();
 y.onclick=function(){try{localStorage.micok='1'}catch(_){}n.remove();b._ok=1;b.click()};x.onclick=function(){n.remove();b.focus()}},true)})();
+
+/* Полоса «Срочно» вверху страницы: кнопка 101 и ссылка на раздел срочной помощи (аудит 05.12.2026) */
+(function(){if(!/\/ops\//.test(location.pathname)||/(sitemap|research|about)\.html/.test(location.pathname))return;
+var T={ru:['Позвонить 101','Когда срочно: 101 или приёмное'],he:['חיוג 101','מתי דחוף: 101 או חדר מיון'],ar:['اتصال 101','متى يكون الأمر عاجلًا: 101 أو الطوارئ'],en:['Call 101','When it is urgent: 101 or the ER']},
+U=/срочно|когда (сообщить|обращаться|сказать|звонить)|urgent|emergency|when to get|when to seek|מתי |דחוף|דחיפות|متى|عاجل|طوارئ|101/i;
+document.querySelectorAll('main>div[data-l]').forEach(function(b){var l=b.getAttribute('data-l'),t=T[l];if(!t||b.querySelector('.sosbar'))return;var tg=null,S=b.querySelectorAll('section[id]');
+for(var i=0;i<S.length&&!tg;i++){var e=S[i];if(/(^| )(vfirst|key)( |$)/.test(e.className))continue;var h=e.querySelector('h2');if(/^(urg|u101|uer)_/.test(e.id)||(h&&U.test(h.textContent)&&!/источник|sources|מקורות|مصادر/i.test(h.textContent)))tg=e}
+var d=document.createElement('div');d.className='sosbar';d.innerHTML='<a class="call" href="tel:101">'+t[0]+'</a>'+(tg?'<a class="go" href="#'+tg.id+'">'+t[1]+'</a>':'');b.insertBefore(d,b.firstChild)})})();
