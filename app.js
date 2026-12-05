@@ -197,3 +197,11 @@ b.appendChild(im);b.appendChild(p);v.parentNode.insertBefore(w,v);w.appendChild(
 var on=0;function show(){if(on)return;on=1;w.classList.add('on');if(b.parentNode)w.removeChild(b);v.controls=true;v.removeAttribute('role');v.removeAttribute('aria-label');v.removeAttribute('tabindex');v.style.cursor=''}
 b.addEventListener('click',function(){show();v.preload='auto';var q=v.play();if(q&&q.catch)q.catch(function(){});try{v.focus({preventScroll:true})}catch(e){}});
 v.addEventListener('play',show)})(V[i])}})();
+
+/* Голосовой поиск: перед первым использованием объяснить, куда уходит голос (приватность, 05.12.2026) */
+(function(){var M={ru:['Голос распознаёт ваш браузер и может передать запись своему поставщику (Google, Apple). Не называйте имя, номер удостоверения и другие личные данные.','Понятно, говорить','Отмена'],he:['הדפדפן שלכם מזהה את הדיבור ועשוי להעביר את ההקלטה לספק שלו (Google,‏ Apple). אל תאמרו שם, מספר ת״ז או פרטים אישיים אחרים.','הבנתי, לדבר','ביטול'],ar:['يتعرّف متصفحكم على الصوت وقد يرسل التسجيل إلى مزوّده (Google، Apple). لا تذكروا الاسم أو رقم الهوية أو معلومات شخصية أخرى.','فهمت، تحدّث','إلغاء'],en:['Your browser recognises your voice and may send the recording to its provider (Google, Apple). Do not say your name, ID number or other personal details.','OK, speak','Cancel']};
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.gmic');if(!b||b._ok)return;try{if(localStorage.micok==='1')return}catch(_){}
+e.preventDefault();e.stopImmediatePropagation();var c=document.body.className.match(/(^| )(ru|he|ar|en)( |$)/),t=M[c?c[2]:'he']||M.he;var host=b.closest('label')||b.parentNode;if(host.nextElementSibling&&host.nextElementSibling.classList.contains('micnote'))return;
+var n=document.createElement('div');n.className='micnote';n.setAttribute('role','note');n.textContent=t[0];n.appendChild(document.createElement('br'));
+var y=document.createElement('button');y.type='button';y.textContent=t[1];var x=document.createElement('button');x.type='button';x.className='no';x.textContent=t[2];n.appendChild(y);n.appendChild(x);host.insertAdjacentElement('afterend',n);y.focus();
+y.onclick=function(){try{localStorage.micok='1'}catch(_){}n.remove();b._ok=1;b.click()};x.onclick=function(){n.remove();b.focus()}},true)})();

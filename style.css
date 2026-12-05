@@ -393,3 +393,10 @@ section.sacc>h2:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .vfp>b{font-size:20px;font-weight:700;line-height:1.2;padding:8px 16px;border-radius:999px;background:#1f7a70;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.35)}
 .vfb:focus-visible{outline:4px solid #ffd27a;outline-offset:-4px}
 @media print{.vfw{display:none!important}}
+
+/* нижняя строка: правовая информация (05.12.2026) */
+.sfoot{max-width:820px;margin:28px auto 36px;padding:14px 18px;border-top:1px solid var(--line,#e2ddd2);text-align:center;font-size:15px;line-height:2;color:var(--ink2)}
+.sfoot a{color:var(--teal-d);text-decoration:underline;text-underline-offset:3px;padding:4px 2px}
+.micnote{margin:8px 0;padding:12px 14px;border-radius:12px;background:var(--dawn-l);border:1px solid #f4d9b4;font-size:16px;line-height:1.45;color:var(--ink)}
+.micnote button{margin-top:8px;margin-inline-end:8px;font:inherit;font-weight:600;padding:8px 16px;border-radius:10px;border:1px solid var(--teal);background:var(--teal);color:#fff;cursor:pointer}
+.micnote button.no{background:#fff;color:var(--teal-d)}
