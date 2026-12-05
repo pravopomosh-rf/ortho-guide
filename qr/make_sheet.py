@@ -68,8 +68,12 @@ ol.how b{flex:0 0 11mm;height:11mm;border-radius:50%;background:#1f7a70;color:#f
 body>*{flex-shrink:0}body.ru .t{font-size:21pt}body.ru .qrbox{flex-basis:72mm}body.ru .top{padding:11mm 16mm 8mm}body.ru .steps div{min-height:21mm}body.ru ol.how li{margin:2.5mm 0}body.ru .feat{margin-top:4mm}body.ru .hi{font-size:36pt}body.ru .mid,body.en .mid{padding-top:7mm}body.ru .ins,body.en .ins{margin-top:7mm}
 .foot u{text-decoration:none;direction:ltr;unicode-bidi:isolate;font-weight:500}
 '''
+import re
+SRC=open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','ops',PAGE+'.html'),encoding='utf8').read()
 def html(L):
-  t=TX[L];url=BASE+PAGE+'.html#lang='+L
+  t=dict(TX[L]);url=BASE+PAGE+'.html#lang='+L
+  m=re.search(r'<div data-l="%s"><a class="back"[^>]*>[^<]*</a><div class="d">[^<]*</div><h1>([^<]*)</h1>'%L,SRC)
+  if m: t['t']=m.group(1).split(':')[0].strip()
   return f'''<!doctype html><html lang="{L}" dir="{t['dir']}"><head><meta charset="utf-8"><style>{CSS}{STY}</style></head><body class="{L}">
 <div class="top"><div class="dep">{t['dep']}</div><div class="hi">{t['hi']}</div><div class="sub">{t['sub']}</div></div>
 <div class="mid"><div class="qrbox">{qr_svg(url)}<div class="scan">{t['scan']}</div></div>
