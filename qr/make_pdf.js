@@ -7,7 +7,7 @@ const FONTS = process.argv[2] || 'node_modules/@fontsource';
 const L = ['he', 'ar', 'ru', 'en'];
 const N = {};
 for (const l of L) { global.window = {}; eval(fs.readFileSync(path.join(ROOT, `nav-${l}.js`), 'utf8')); N[l] = window.NAVD[l]; }
-const id = h => h.replace('ops/', '').replace('.html', '');
+const id = h => h.replace('ops/', '').replace('.html#to=', '-').replace('.html', '');
 const title = (l, h) => { for (const s of N[l].secs) for (const i of s.items) if (i.h === h) return i.t; return ''; };
 const secT = (l, k) => (N[l].secs.find(s => s.k === k) || {}).t || '';
 const SITEMAP = { he: 'כל הנושאים באתר', ar: 'كل مواضيع الموقع', ru: 'Все темы сайта', en: 'All topics on the site' };
@@ -61,6 +61,7 @@ ${groups.map(g => { const rows = []; for (let k = 0; k < g.items.length; k += 4)
   const h = `<h2><div dir="rtl">${g.t.he} <span>· ${g.t.ar}</span></div><div>${g.t.ru} <span>· ${g.t.en}</span></div></h2>`;
   return `<div class="k">${h}${rows[0]}</div>` + rows.slice(1).map(r => `<div class="k">${r}</div>`).join(''); }).join('\n')}
 </body></html>`;
+if (process.env.HTML_OUT) { fs.writeFileSync(process.env.HTML_OUT, html); console.log('html', process.env.HTML_OUT, 'groups', groups.length, 'cards', groups.reduce((a, g) => a + g.items.length, 0), 'missing', missing); process.exit(0); }
 (async () => {
   const { chromium } = require('playwright');
   const b = await chromium.launch(); const pg = await b.newPage();

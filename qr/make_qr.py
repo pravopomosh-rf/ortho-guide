@@ -27,7 +27,19 @@ def save(url, path):
     q.make_image(fill_color="black", back_color="white").save(path)
 
 
+# topics that are an anchor inside a page (nav href "ops/<page>.html#to=<x>") -> qr/<page>-<x>.png
+EXTRA = {"fusion-discectomy-long": ("fusion-discectomy", "to=long")}
+
 rows = []
+for name, (page, anc) in EXTRA.items():
+    url = f"{BASE}/ops/{page}.html#{anc}"
+    save(url, os.path.join(HERE, f"{name}.png"))
+    rows.append([name, "", url, f"{name}.png"])
+    for lang in LANGS:
+        os.makedirs(os.path.join(HERE, lang), exist_ok=True)
+        u = f"{url}&lang={lang}"
+        save(u, os.path.join(HERE, lang, f"{name}.png"))
+        rows.append([name, lang, u, f"{lang}/{name}.png"])
 for op in OPS:
     url = f"{BASE}/ops/{op}.html"
     save(url, os.path.join(HERE, f"{op}.png"))
