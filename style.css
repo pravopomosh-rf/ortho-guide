@@ -420,3 +420,7 @@ a.pc .pt.psub{font-weight:500;font-size:16px;color:#46595a}
 a.pc .pt{overflow-wrap:break-word;hyphens:auto}
 .vh{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;white-space:nowrap!important}
 @media(min-width:700px){.ctt{font-size:18px}.ctt.lw{font-size:16px}}
+.call101{display:flex;align-items:center;justify-content:center;gap:12px;margin:16px 0 0;padding:16px 20px;border-radius:18px;background:#a3221b;color:#fff;font-weight:700;font-size:1.25em;text-decoration:none;box-shadow:var(--shadow);min-height:56px}
+.call101 svg{width:28px;height:28px;flex:none}
+.call101:focus-visible{outline:3px solid #1d1d1d;outline-offset:3px}
+.call101 span{unicode-bidi:plaintext}
