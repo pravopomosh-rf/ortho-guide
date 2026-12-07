@@ -112,7 +112,17 @@ def html(L):
     m = re.search(r'<div data-l="%s"><a class="back"[^>]*>[^<]*</a><div class="d">[^<]*</div><h1>([^<]*)</h1>' % L, SRC)
     title = m.group(1).split(':')[0].strip() if m else PAGE
     how = ''.join(f'<li><b>{i+1}</b><span>{s}</span></li>' for i, s in enumerate(t['how']))
-    stp = ''.join(f'<li><i>{i+1}</i>{s}</li>' for i, s in enumerate(t['steps']))
+    steps = t['steps']
+    if not PAGE.endswith('-path'):
+        mi = SRC.find('<main>'); mb = re.search(r'<div data-l="%s">(.*?)(?=<div data-l="(?:ru|he|ar|en|am)">|</main>)' % L, SRC[mi:], re.S)
+        hs = [re.sub(r'<[^>]+>', '', h).strip() for h in re.findall(r'<h2[^>]*>(.*?)</h2>', mb.group(1) if mb else '', re.S)]
+        hs = hs[2:] if len(hs) > 6 else hs
+        out = []
+        for h in hs:
+            h = h if len(h) <= 38 else h[:36].rsplit(' ', 1)[0] + '…'
+            if h not in out: out.append(h)
+        if len(out) >= 3: steps = out[:5]
+    stp = ''.join(f'<li><i>{i+1}</i>{s}</li>' for i, s in enumerate(steps))
     sos = f'<div class="sos"><div class="n"><bdi dir="ltr">101</bdi></div><div class="x">{t["sos"]}</div></div>'
     adr = f'<div class="adr url"><span class="ltr">{url.replace("https://", "")}</span></div>'
     if LAY == 'A':
@@ -139,6 +149,13 @@ with sync_playwright() as p:
     for L in LANGS:
         pg.set_content(html(L), wait_until='load'); pg.evaluate('document.fonts.ready')
         over = pg.evaluate('document.body.scrollHeight>document.body.clientHeight+2')
+        for lvl in (1, 2, 3):
+            if not pg.evaluate('document.body.scrollHeight>document.body.clientHeight+1'): break
+            pg.evaluate("""l=>{const b=document.body,q=document.querySelector('.qr'),tt=document.querySelector('.tt');
+              const fs=parseFloat(getComputedStyle(tt).fontSize);tt.style.fontSize=(fs*0.86)+'px';
+              q.style.width=(q.getBoundingClientRect().width*0.9)+'px';
+              const li=[...document.querySelectorAll('.stp li')];li.slice(l==1?4:3).forEach(x=>x.remove());
+              if(l==3){document.querySelectorAll('.cta,.how,.help').forEach(x=>{x.style.marginTop='2mm'})}}""", lvl)
         pg.pdf(path=f'{OUT}/{PAGE}_{L}_{LAY}.pdf', width='210mm', height='297mm', print_background=True)
         pg.screenshot(path=f'{OUT}/{PAGE}_{L}_{LAY}.png'); print('ok', L, LAY, pg.evaluate('document.body.scrollHeight-document.body.clientHeight'))
     b.close()
