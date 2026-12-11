@@ -209,7 +209,7 @@ def s_sniff(fr,t):  # 52.71 - 58.2
 def render_frame(t):
     fr=BG.copy()
     s_hero(fr,t); s_cross(fr,t); s_soft(fr,t); s_tox(fr,t); s_trash(fr,t); s_hard(fr,t); s_cut(fr,t); s_sniff(fr,t)
-    scene_cta(fr,t,58.3,[('שמרו את הסרטון',92,58.45),('ושלחו למי שמגרד',84,60.1),('את העובש וממשיך לאכול',72,60.6)],60.1)
+    scene_cta(fr,t,58.3,[('שמרו את הסרטון',92,58.45),('ושלחו למי שתמיד רק מגרד',80,60.1),('את העובש וממשיך לאכול',72,61.0)],60.1)
     if t<58.3: captions(fr,t,CH)
     return fr
 if __name__=='__main__': main(render_frame,DUR)
