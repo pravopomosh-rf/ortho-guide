@@ -86,8 +86,52 @@ def group_img(markup,size,plainc,pillc,pillfg,w='Bold',S=1.0):
         if rtl: x-=i.width; out.alpha_composite(i,(x,(H-i.height)//2)); x-=gap
         else: out.alpha_composite(i,(x,(H-i.height)//2)); x+=i.width+gap
     return out
+def rich_img(it,S):
+    size=int(it['size']*S); col=tuple(it.get('color',[18,22,38])); acc=tuple(it.get('accent',[20,120,100])); w=it.get('weight','Bold')
+    maxw=it.get('maxw',640)*S
+    while True:
+        lines=[]
+        for ln in it['he'].split('\n'):
+            segs=[(m.group(1),True) if m.group(1) is not None else (m.group(2),False) for m in re.finditer(r'\[([^\]]*)\]|([^\[]+)',ln)]
+            ims=[he_img(t.strip(),size,acc if a else col,w) for t,a in segs if t.strip()]
+            gap=int(size*0.26); Wt=sum(i.width for i in ims)+gap*(len(ims)-1); H=max(i.height for i in ims)
+            o=Image.new('RGBA',(Wt,H),(0,0,0,0)); x=Wt
+            for i in ims: x-=i.width; o.alpha_composite(i,(x,(H-i.height)//2)); x-=gap
+            lines.append(o)
+        if it.get('sub'):
+            for sl in it['sub'].split('\n'): lines.append(he_img(sl,int(size*it.get('subr',0.66)),tuple(it.get('subc',[95,105,120])),it.get('subw','Medium')))
+        W=max(l.width for l in lines)
+        if W<=maxw or size<10: break
+        size=int(size*0.94)
+    al=it.get('align','r'); ys=[]; y=0
+    for k,l in enumerate(lines):
+        ys.append(y); y+=int(l.height*it.get('gap',0.98))
+    Ht=ys[-1]+lines[-1].height
+    out=Image.new('RGBA',(W,Ht),(0,0,0,0))
+    for k,l in enumerate(lines):
+        x=W-l.width if al=='r' else ((W-l.width)//2 if al=='c' else 0)
+        out.alpha_composite(l,(x,ys[k]))
+    if it.get('bg'):
+        px=int(it.get('padx',14)*S); py=int(it.get('pady',8)*S)
+        bw=out.width+2*px; bh=out.height+2*py
+        if it.get('minw'): bw=max(bw,int(it['minw']*S))
+        if it.get('minh'): bh=max(bh,int(it['minh']*S))
+        b=Image.new('RGBA',(bw,bh),(0,0,0,0)); bg=tuple(it['bg']); bg=bg if len(bg)==4 else bg+(255,)
+        if it.get('ol'): ImageDraw.Draw(b).rounded_rectangle([0,0,bw-1,bh-1],radius=int(it.get('radius',10)*S),fill=bg,outline=tuple(it['ol'])+(255,),width=max(2,int(it.get('olw',1.6)*S)))
+        else: ImageDraw.Draw(b).rounded_rectangle([0,0,bw-1,bh-1],radius=int(it.get('radius',10)*S),fill=bg)
+        if it.get('bar'): ImageDraw.Draw(b).rounded_rectangle([bw-int(5*S),0,bw-1,bh-1],radius=int(2*S),fill=tuple(it['bar'])+(255,))
+        b.alpha_composite(out,((bw-out.width)//2 if al=='c' or it.get('minw') is None else bw-px-out.width,(bh-out.height)//2)); out=b
+    return out
 def build_label(it,S):
     """returns RGBA image (output px) and center"""
+    if it.get('kind') in ('rich','cap'):
+        im=rich_img(it,S)
+        if 'rx' in it: cx=it['rx']*S-im.width/2
+        elif 'lx' in it: cx=it['lx']*S+im.width/2
+        else: cx=it.get('cx',360)*S
+        if 'ty' in it: cy=it['ty']*S+im.height/2
+        else: cy=it['cy']*S
+        return im,cx,cy
     x,y,w,h=it['box']
     size=int(it.get('size',h*1.42)*S)
     maxw=it.get('maxw',max(w*1.3,h*4))*S
@@ -146,6 +190,8 @@ def render(src,items,segs,dur,out,wav=None,S=1.5,ext=0.15,fade=0.2,t_from=0,t_to
                 hs=sorted(b[3] for b in it['boxes']); it.setdefault('size',hs[len(hs)//2]*1.2)
                 it['box']=[it['ubox'][0],it['ubox'][1],it['ubox'][2]-it['ubox'][0],it['ubox'][3]-it['ubox'][1]]
                 it.setdefault('maxw',680)
+            elif it.get('kind') in ('rich','cap'):
+                it.setdefault('rects',[])
             elif it.get('kind')=='block':
                 it.setdefault('color',[150,165,200]); it['rects']=[it['mask']]
             else:
@@ -167,7 +213,7 @@ def render(src,items,segs,dur,out,wav=None,S=1.5,ext=0.15,fade=0.2,t_from=0,t_to
             ok,f=cap.read(); cur+=1
             if ok: frame=f
         img=frame.copy()
-        act=[it for it in items if it['t0']-ext<=st<=it['t1']+ext]
+        act=[it for it in items if it['t0']-it.get('exti',it.get('ext',ext))<=st<=it['t1']+it.get('exto',it.get('ext',ext))]
         if act:
             m=np.zeros(img.shape[:2],np.uint8)
             for it in act:
@@ -178,7 +224,7 @@ def render(src,items,segs,dur,out,wav=None,S=1.5,ext=0.15,fade=0.2,t_from=0,t_to
         img=cv2.resize(img,(OW,OH),interpolation=cv2.INTER_LANCZOS4)
         pim=Image.fromarray(cv2.cvtColor(img,cv2.COLOR_BGR2RGB)).convert('RGBA')
         for it in act:
-            a=min(1,max(0,(st-it['t0'])/fade+0.5))*min(1,max(0,(it['t1']-st)/fade+0.5))
+            fd=it.get('fade',fade); fi=it.get('fin',fd); fo=it.get('fout',fd); a=min(1,max(0,(st-it['t0'])/fi+0.5))*min(1,max(0,(it['t1']-st)/fo+0.5))
             if a<=0.01: continue
             if it['_img'] is None: it['_img']=build_label(it,S)
             im,cx,cy=it['_img']
