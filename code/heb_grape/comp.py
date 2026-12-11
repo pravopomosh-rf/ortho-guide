@@ -149,8 +149,9 @@ def words_timed(a,b,s):
     return out
 CAP_Y=1500
 def captions(fr,t):
-    for (a,b,s) in CH:
-        if a-0.12<=t<=b+0.25:
+    act=[c for c in CH if c[0]-0.12<=t<=c[1]+0.25]
+    for (a,b,s) in act[-1:]:  # later caption wins when windows overlap
+        if True:
             hold=min(1,(t-a+0.12)/0.15)*min(1,(b+0.25-t)/0.15)
             ws=words_timed(a,b,s)
             # build line image with per-word color
